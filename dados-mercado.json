@@ -1,17 +1,17 @@
 {
-  "atualizado": "2026-11-27T19:44:00.284811",
-  "semana": "23/11 – 29/11/2026",
+  "atualizado": "2026-11-30T23:47:09.959020",
+  "semana": "30/11 – 06/12/2026",
   "nacional": {
-    "paridade": 71.3,
-    "etanol_medio": 4.71,
-    "gasolina_media": 6.61,
+    "paridade": 70.9,
+    "etanol_medio": 4.7,
+    "gasolina_media": 6.63,
     "municipios_vantajosos": 11,
-    "municipios_pesquisados": 27
+    "municipios_pesquisados": 26
   },
   "brent": {
-    "valor": 90.84,
-    "variacao": -3.98,
-    "data": "27/11/2026",
+    "valor": 88.0,
+    "variacao": -7.8,
+    "data": "30/11/2026",
     "fonte": "Yahoo Finance (ICE Brent)"
   },
   "etanol_paulinia": {
@@ -44,121 +44,115 @@
   ],
   "historico_brent": [
     {
-      "data": "07/10",
-      "valor": 104.28
+      "data": "08/10",
+      "valor": 104.72
     },
     {
-      "data": "14/10",
-      "valor": 105.92
+      "data": "15/10",
+      "valor": 109.86
     },
     {
-      "data": "21/10",
-      "valor": 113.17
+      "data": "22/10",
+      "valor": 116.72
     },
     {
-      "data": "28/10",
-      "valor": 114.88
+      "data": "29/10",
+      "valor": 117.64
     },
     {
-      "data": "05/11",
-      "valor": 98.29
+      "data": "06/11",
+      "valor": 98.32
     },
     {
-      "data": "12/11",
-      "valor": 95.82
+      "data": "13/11",
+      "valor": 95.84
     },
     {
-      "data": "19/11",
-      "valor": 91.98
+      "data": "20/11",
+      "valor": 92.57
     },
     {
-      "data": "27/11",
-      "valor": 90.84
+      "data": "30/11",
+      "valor": 88.0
     }
   ],
   "estados": [
     {
       "uf": "AC",
       "nome": "Acre",
-      "etanol": 4.8,
-      "gasolina": 7.23
+      "etanol": 4.81,
+      "gasolina": 7.18
     },
     {
       "uf": "AL",
       "nome": "Alagoas",
-      "etanol": 4.9,
-      "gasolina": 6.61
-    },
-    {
-      "uf": "AP",
-      "nome": "Amapá",
-      "etanol": 5.59,
-      "gasolina": 6.38
+      "etanol": 4.89,
+      "gasolina": 6.54
     },
     {
       "uf": "AM",
       "nome": "Amazonas",
-      "etanol": 4.82,
-      "gasolina": 6.52
+      "etanol": 4.96,
+      "gasolina": 6.94
     },
     {
       "uf": "BA",
       "nome": "Bahia",
-      "etanol": 4.58,
-      "gasolina": 6.42
+      "etanol": 4.6,
+      "gasolina": 6.4
     },
     {
       "uf": "CE",
       "nome": "Ceará",
-      "etanol": 4.92,
-      "gasolina": 6.96
+      "etanol": 4.91,
+      "gasolina": 6.97
     },
     {
       "uf": "DF",
       "nome": "Distrito Federal",
-      "etanol": 4.48,
-      "gasolina": 6.54
+      "etanol": 4.44,
+      "gasolina": 6.49
     },
     {
       "uf": "ES",
       "nome": "Espírito Santo",
-      "etanol": 4.83,
-      "gasolina": 6.22
+      "etanol": 4.78,
+      "gasolina": 6.24
     },
     {
       "uf": "GO",
       "nome": "Goiás",
-      "etanol": 4.47,
-      "gasolina": 6.74
+      "etanol": 4.46,
+      "gasolina": 6.73
     },
     {
       "uf": "MA",
       "nome": "Maranhão",
-      "etanol": 4.72,
-      "gasolina": 6.19
+      "etanol": 4.82,
+      "gasolina": 6.22
     },
     {
       "uf": "MT",
       "nome": "Mato Grosso",
-      "etanol": 4.23,
-      "gasolina": 6.89
+      "etanol": 4.25,
+      "gasolina": 6.92
     },
     {
       "uf": "MS",
       "nome": "Mato Grosso do Sul",
-      "etanol": 3.96,
-      "gasolina": 6.25
+      "etanol": 4.04,
+      "gasolina": 6.26
     },
     {
       "uf": "MG",
       "nome": "Minas Gerais",
-      "etanol": 4.65,
+      "etanol": 4.53,
       "gasolina": 6.49
     },
     {
       "uf": "PA",
       "nome": "Pará",
-      "etanol": 4.36,
+      "etanol": 4.5,
       "gasolina": 6.37
     },
     {
@@ -170,44 +164,44 @@
     {
       "uf": "PR",
       "nome": "Paraná",
-      "etanol": 4.63,
-      "gasolina": 6.74
+      "etanol": 4.76,
+      "gasolina": 6.82
     },
     {
       "uf": "PE",
       "nome": "Pernambuco",
-      "etanol": 4.68,
-      "gasolina": 6.77
+      "etanol": 4.64,
+      "gasolina": 6.75
     },
     {
       "uf": "PI",
       "nome": "Piauí",
-      "etanol": 4.76,
-      "gasolina": 6.65
+      "etanol": 4.83,
+      "gasolina": 6.68
     },
     {
       "uf": "RJ",
       "nome": "Rio de Janeiro",
-      "etanol": 4.82,
+      "etanol": 4.85,
       "gasolina": 6.5
     },
     {
       "uf": "RN",
       "nome": "Rio Grande do Norte",
-      "etanol": 4.73,
-      "gasolina": 6.23
+      "etanol": 4.71,
+      "gasolina": 6.21
     },
     {
       "uf": "RS",
       "nome": "Rio Grande do Sul",
-      "etanol": 4.62,
-      "gasolina": 5.87
+      "etanol": 4.6,
+      "gasolina": 5.84
     },
     {
       "uf": "RO",
       "nome": "Rondônia",
-      "etanol": 5.05,
-      "gasolina": 7.47
+      "etanol": 5.06,
+      "gasolina": 7.51
     },
     {
       "uf": "RR",
@@ -218,43 +212,35 @@
     {
       "uf": "SC",
       "nome": "Santa Catarina",
-      "etanol": 4.64,
-      "gasolina": 6.38
+      "etanol": 4.71,
+      "gasolina": 6.33
     },
     {
       "uf": "SP",
       "nome": "São Paulo",
-      "etanol": 4.14,
-      "gasolina": 6.35
+      "etanol": 4.19,
+      "gasolina": 6.34
     },
     {
       "uf": "SE",
       "nome": "Sergipe",
-      "etanol": 5.17,
-      "gasolina": 6.94
+      "etanol": 5.11,
+      "gasolina": 6.85
     },
     {
       "uf": "TO",
       "nome": "Tocantins",
-      "etanol": 5.04,
-      "gasolina": 7.02
+      "etanol": 5.05,
+      "gasolina": 7.04
     }
   ],
   "pln_diario": {
-    "data": "26/11/2026",
-    "valor_m3": 3091.0,
-    "valor_litro": 3.091,
-    "anterior_litro": 3.0835,
-    "variacao_dia": 0.24,
+    "data": "30/11/2026",
+    "valor_m3": 3072.5,
+    "valor_litro": 3.0725,
+    "anterior_litro": 3.0825,
+    "variacao_dia": -0.32,
     "historico": [
-      {
-        "data": "12/11/2026",
-        "valor_litro": 3.019
-      },
-      {
-        "data": "13/11/2026",
-        "valor_litro": 3.0435
-      },
       {
         "data": "16/11/2026",
         "valor_litro": 3.058
@@ -286,19 +272,99 @@
       {
         "data": "26/11/2026",
         "valor_litro": 3.091
+      },
+      {
+        "data": "27/11/2026",
+        "valor_litro": 3.0825
+      },
+      {
+        "data": "30/11/2026",
+        "valor_litro": 3.0725
       }
     ],
     "fonte": "CEPEA/ESALQ/B3 — Indicador diário do etanol hidratado, posto Paulínia (SP)"
   },
   "diagnostico_anp": {
+    "ed48": "download falhou: <urlopen error [Errno 104] Connection reset by peer>",
     "ed47": "download falhou: <urlopen error [Errno 104] Connection reset by peer>",
-    "ed46": "download falhou: <urlopen error [Errno 104] Connection reset by peer>",
-    "ed45": "download falhou: <urlopen error [Errno 104] Connection reset by peer>"
+    "ed46": "download falhou: <urlopen error [Errno 104] Connection reset by peer>"
   },
   "diagnostico_pln": {
     "status": "ok"
   },
   "noticias": [
+    {
+      "titulo": "Brasil deve importar 704 milhões de litros de etanol nesta safra, diz StoneX",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/brasil-deve-importar-704-milhoes-de-litros-de-etanol-nesta-safra-diz-stonex",
+      "tag": "Etanol",
+      "data": "30/11/2026",
+      "titulo_en": "Brazil expected to import 704 million liters of ethanol this harvest, says StoneX"
+    },
+    {
+      "titulo": "Usinas do Centro-Sul devem deixar 40 milhões de toneladas de cana para a safra que vem",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/usinas-do-centro-sul-devem-deixar-40-milhoes-de-toneladas-de-cana-para-a-safra-que-vem",
+      "tag": "Produção",
+      "data": "30/11/2026",
+      "titulo_en": "Mills in the Center-South region are expected to leave 40 million tons of sugarcane for the upcoming harvest."
+    },
+    {
+      "titulo": "São Luiz, do grupo Quagliato, vence premiação dos canaviais mais eficientes de 2026",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/sao-luiz-do-grupo-quagliato-vence-premiacao-dos-canaviais-mais-eficientes-de-2026",
+      "tag": "Etanol",
+      "data": "30/11/2026",
+      "titulo_en": "São Luiz, part of the Quagliato Group, wins award for the most efficient sugarcane fields of 2026"
+    },
+    {
+      "titulo": "Moagem de cana será recorde em 2027/28 e produção de açúcar saltará, diz StoneX",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/moagem-de-cana-sera-recorde-em-2027-28-e-producao-de-acucar-saltara-diz-stonex",
+      "tag": "Produção",
+      "data": "30/11/2026",
+      "titulo_en": "Sugarcane crushing will reach record levels in 2027/28, and sugar production will surge, says StoneX"
+    },
+    {
+      "titulo": "Bancos são convidados a fazer propostas para processo de venda da Raízen Combustíveis",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/bancos-sao-convidados-a-fazer-propostas-para-processo-de-venda-da-raizen-combustiveis",
+      "tag": "Etanol",
+      "data": "30/11/2026",
+      "titulo_en": "Banks are invited to submit proposals for the sale of Raízen Combustíveis"
+    },
+    {
+      "titulo": "Preços nos postos: Relação entre etanol e gasolina sobe para 66,8% na semana",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/precos-nos-postos-relacao-entre-etanol-e-gasolina-sobe-para-66-8-na-semana",
+      "tag": "Etanol",
+      "data": "30/11/2026",
+      "titulo_en": "Prices at the pump: Ratio of ethanol to gasoline rises to 66.8% in the week"
+    },
+    {
+      "titulo": "UE abre investigação antidumping sobre importações de combustível sustentável de aviação",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/ue-abre-investigacao-antidumping-sobre-importacoes-de-combustivel-sustentavel-de-aviacao",
+      "tag": "Etanol",
+      "data": "30/11/2026",
+      "titulo_en": "EU opens anti-dumping investigation into imports of sustainable aviation fuel"
+    },
+    {
+      "titulo": "Entidades defendem renovação do E32 e Santander aponta sobreoferta no etanol",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/entidades-defendem-renovacao-do-e32-e-santander-aponta-sobreoferta-no-etanol",
+      "tag": "Etanol",
+      "data": "30/11/2026",
+      "titulo_en": "Industry groups advocate E32 renewal, while Santander points to ethanol oversupply"
+    },
+    {
+      "titulo": "Posto de empresário investigado por ligação com PCC vende gasolina com 57% de etanol",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/posto-de-empresario-investigado-por-ligacao-com-pcc-vende-gasolina-com-57-de-etanol",
+      "tag": "Etanol",
+      "data": "30/11/2026",
+      "titulo_en": "Gas station owned by businessman under investigation for links to the PCC sells gasoline with 57% ethanol"
+    },
     {
       "titulo": "Roraima deve receber usina de etanol de R$ 2 bilhões, afirma secretário",
       "fonte": "NovaCana",
@@ -306,78 +372,6 @@
       "tag": "Etanol",
       "data": "27/11/2026",
       "titulo_en": "Roraima set to receive R$2 billion ethanol plant, says secretary"
-    },
-    {
-      "titulo": "Usina Caeté conquista certificação Bonsucro em São Miguel dos Campos (AL)",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/usina-caete-conquista-certificacao-bonsucro-em-sao-miguel-dos-campos-al",
-      "tag": "Produção",
-      "data": "27/11/2026",
-      "titulo_en": "Usina Caeté earns Bonsucro certification in São Miguel dos Campos (AL)"
-    },
-    {
-      "titulo": "Entidades defendem renovação da mistura de 32% de etanol anidro à gasolina",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/entidades-defendem-renovacao-da-mistura-de-32-de-etanol-anidro-a-gasolina",
-      "tag": "Etanol",
-      "data": "27/11/2026",
-      "titulo_en": "Organizations advocate renewing the 32% anhydrous ethanol-gasoline blend"
-    },
-    {
-      "titulo": "Raízen avalia venda de sua divisão de distribuição de combustíveis, diz Ometto",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/raizen-avalia-venda-de-sua-divisao-de-distribuicao-de-combustiveis-diz-ometto",
-      "tag": "Etanol",
-      "data": "27/11/2026",
-      "titulo_en": "Raízen is considering the sale of its fuel distribution division, says Ometto"
-    },
-    {
-      "titulo": "Apesar de bonificação, CBios não “pagam” investimentos em captura de CO2",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/apesar-de-bonificacao-cbios-nao-pagam-investimentos-em-captura-de-co2",
-      "tag": "RenovaBio",
-      "data": "27/11/2026",
-      "titulo_en": "Despite the bonus, CBios do not “pay” for investments in CO2 capture"
-    },
-    {
-      "titulo": "Governo prorroga subsídio de R$ 2,12 ao diesel por mais 30 dias",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/governo-prorroga-subsidio-de-r-2-12-ao-diesel-por-mais-30-dias",
-      "tag": "Etanol",
-      "data": "27/11/2026",
-      "titulo_en": "Government extends R$2.12 diesel subsidy for another 30 days"
-    },
-    {
-      "titulo": "Ambientalistas pedem auditoria em subsídios a combustíveis fósseis no Brasil",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/ambientalistas-pedem-auditoria-em-subsidios-a-combustiveis-fosseis-no-brasil",
-      "tag": "Etanol",
-      "data": "27/11/2026",
-      "titulo_en": "Environmentalists call for an audit of fossil fuel subsidies in Brazil"
-    },
-    {
-      "titulo": "MME reforça que não há risco de desabastecimento de etanol anidro durante entressafra",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/mme-reforca-que-nao-ha-risco-de-desabastecimento-de-etanol-anidro-durante-entressafra",
-      "tag": "Etanol",
-      "data": "26/11/2026",
-      "titulo_en": "MME emphasizes that there is no risk of a shortage of anhydrous ethanol during the off-season"
-    },
-    {
-      "titulo": "Subsídios aos combustíveis já somam R$ 75 bilhões; valor deve subir até o fim do ano",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/subsidios-aos-combustiveis-ja-somam-r-75-bilhoes-valor-deve-subir-ate-o-fim-do-ano",
-      "tag": "Etanol",
-      "data": "26/11/2026",
-      "titulo_en": "Fuel subsidies already total R$75 billion; the amount is expected to rise by the end of the year"
-    },
-    {
-      "titulo": "Entressafra da cana desafia expansão do biometano e metas do Combustível do Futuro",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/entressafra-da-cana-desafia-expansao-do-biometano-e-metas-do-combustivel-do-futuro",
-      "tag": "Produção",
-      "data": "25/11/2026",
-      "titulo_en": "Sugarcane off-season challenges the expansion of biomethane and Fuel of the Future targets"
     }
   ]
 }
