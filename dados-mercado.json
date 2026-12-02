@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-11-30T23:47:09.959020",
+  "atualizado": "2026-12-02T08:19:25.530459",
   "semana": "30/11 – 06/12/2026",
   "nacional": {
     "paridade": 70.9,
@@ -9,9 +9,9 @@
     "municipios_pesquisados": 26
   },
   "brent": {
-    "valor": 88.0,
-    "variacao": -7.8,
-    "data": "30/11/2026",
+    "valor": 93.21,
+    "variacao": -1.67,
+    "data": "02/12/2026",
     "fonte": "Yahoo Finance (ICE Brent)"
   },
   "etanol_paulinia": {
@@ -44,36 +44,36 @@
   ],
   "historico_brent": [
     {
-      "data": "08/10",
-      "valor": 104.72
+      "data": "12/10",
+      "valor": 105.69
     },
     {
-      "data": "15/10",
-      "valor": 109.86
+      "data": "19/10",
+      "valor": 108.79
     },
     {
-      "data": "22/10",
-      "valor": 116.72
+      "data": "26/10",
+      "valor": 113.88
     },
     {
-      "data": "29/10",
-      "valor": 117.64
+      "data": "03/11",
+      "valor": 103.6
     },
     {
-      "data": "06/11",
-      "valor": 98.32
+      "data": "10/11",
+      "valor": 91.49
     },
     {
-      "data": "13/11",
-      "valor": 95.84
+      "data": "17/11",
+      "valor": 93.14
     },
     {
-      "data": "20/11",
-      "valor": 92.57
+      "data": "24/11",
+      "valor": 91.4
     },
     {
-      "data": "30/11",
-      "valor": 88.0
+      "data": "02/12",
+      "valor": 93.21
     }
   ],
   "estados": [
@@ -235,16 +235,12 @@
     }
   ],
   "pln_diario": {
-    "data": "30/11/2026",
-    "valor_m3": 3072.5,
-    "valor_litro": 3.0725,
-    "anterior_litro": 3.0825,
-    "variacao_dia": -0.32,
+    "data": "01/12/2026",
+    "valor_m3": 3081.5,
+    "valor_litro": 3.0815,
+    "anterior_litro": 3.0725,
+    "variacao_dia": 0.29,
     "historico": [
-      {
-        "data": "16/11/2026",
-        "valor_litro": 3.058
-      },
       {
         "data": "17/11/2026",
         "valor_litro": 3.075
@@ -280,19 +276,71 @@
       {
         "data": "30/11/2026",
         "valor_litro": 3.0725
+      },
+      {
+        "data": "01/12/2026",
+        "valor_litro": 3.0815
       }
     ],
     "fonte": "CEPEA/ESALQ/B3 — Indicador diário do etanol hidratado, posto Paulínia (SP)"
   },
   "diagnostico_anp": {
-    "ed48": "download falhou: <urlopen error [Errno 104] Connection reset by peer>",
-    "ed47": "download falhou: <urlopen error [Errno 104] Connection reset by peer>",
-    "ed46": "download falhou: <urlopen error [Errno 104] Connection reset by peer>"
+    "ed48": "download falhou: HTTP Error 404: Not Found",
+    "ed47": "download falhou: HTTP Error 404: Not Found",
+    "ed46": "download falhou: HTTP Error 404: Not Found"
   },
   "diagnostico_pln": {
     "status": "ok"
   },
   "noticias": [
+    {
+      "titulo": "Há um mês para prazo do RenovaBio, distribuidoras atingem 59,7% da meta",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/ha-um-mes-para-prazo-do-renovabio-distribuidoras-atingiram-59-7-da-meta",
+      "tag": "RenovaBio",
+      "data": "02/12/2026",
+      "titulo_en": "Há um mês para prazo do RenovaBio, distribuidoras atingem 59,7% da meta"
+    },
+    {
+      "titulo": "[Opinião] Manejo varietal contribui para a produtividade e eficiência na produção de cana",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/opiniao-manejo-varietal-contribui-para-a-produtividade-e-eficiencia-na-producao-de-cana",
+      "tag": "Produção",
+      "data": "02/12/2026",
+      "titulo_en": "[Opinião] Manejo varietal contribui para a produtividade e eficiência na produção de cana"
+    },
+    {
+      "titulo": "[Cepea] Produção limitada pelas chuvas sustenta preços do açúcar cristal no mercado paulista",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/cepea-oferta-limitada-pelas-chuvas-sustenta-precos-do-acucar-cristal-no-mercado-paulista",
+      "tag": "Produção",
+      "data": "02/12/2026",
+      "titulo_en": "[Cepea] Produção limitada pelas chuvas sustenta preços do açúcar cristal no mercado paulista"
+    },
+    {
+      "titulo": "[Cepea] Com oferta restrita, preços de anidro e hidratado avançam em novembro",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/etanol-hidratado-cai-0-21-e-anidro-sobe-0-97-na-semana-nas-usinas-paulistas",
+      "tag": "Etanol",
+      "data": "02/12/2026",
+      "titulo_en": "[Cepea] Com oferta restrita, preços de anidro e hidratado avançam em novembro"
+    },
+    {
+      "titulo": "Datagro prevê aumento na produção de etanol de cana do Centro-Sul em 2026/27",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/datagro-preve-aumento-na-producao-de-etanol-de-cana-do-centro-sul-em-2026-27",
+      "tag": "Etanol",
+      "data": "02/12/2026",
+      "titulo_en": "Datagro prevê aumento na produção de etanol de cana do Centro-Sul em 2026/27"
+    },
+    {
+      "titulo": "Agricultores dos EUA receberão auxílio para combustível apenas em 2027",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/agricultores-dos-eua-receberao-auxilio-para-combustivel-apenas-em-2027",
+      "tag": "Etanol",
+      "data": "02/12/2026",
+      "titulo_en": "Agricultores dos EUA receberão auxílio para combustível apenas em 2027"
+    },
     {
       "titulo": "Brasil deve importar 704 milhões de litros de etanol nesta safra, diz StoneX",
       "fonte": "NovaCana",
@@ -324,54 +372,6 @@
       "tag": "Produção",
       "data": "30/11/2026",
       "titulo_en": "Sugarcane crushing will reach record levels in 2027/28, and sugar production will surge, says StoneX"
-    },
-    {
-      "titulo": "Bancos são convidados a fazer propostas para processo de venda da Raízen Combustíveis",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/bancos-sao-convidados-a-fazer-propostas-para-processo-de-venda-da-raizen-combustiveis",
-      "tag": "Etanol",
-      "data": "30/11/2026",
-      "titulo_en": "Banks are invited to submit proposals for the sale of Raízen Combustíveis"
-    },
-    {
-      "titulo": "Preços nos postos: Relação entre etanol e gasolina sobe para 66,8% na semana",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/precos-nos-postos-relacao-entre-etanol-e-gasolina-sobe-para-66-8-na-semana",
-      "tag": "Etanol",
-      "data": "30/11/2026",
-      "titulo_en": "Prices at the pump: Ratio of ethanol to gasoline rises to 66.8% in the week"
-    },
-    {
-      "titulo": "UE abre investigação antidumping sobre importações de combustível sustentável de aviação",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/ue-abre-investigacao-antidumping-sobre-importacoes-de-combustivel-sustentavel-de-aviacao",
-      "tag": "Etanol",
-      "data": "30/11/2026",
-      "titulo_en": "EU opens anti-dumping investigation into imports of sustainable aviation fuel"
-    },
-    {
-      "titulo": "Entidades defendem renovação do E32 e Santander aponta sobreoferta no etanol",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/entidades-defendem-renovacao-do-e32-e-santander-aponta-sobreoferta-no-etanol",
-      "tag": "Etanol",
-      "data": "30/11/2026",
-      "titulo_en": "Industry groups advocate E32 renewal, while Santander points to ethanol oversupply"
-    },
-    {
-      "titulo": "Posto de empresário investigado por ligação com PCC vende gasolina com 57% de etanol",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/posto-de-empresario-investigado-por-ligacao-com-pcc-vende-gasolina-com-57-de-etanol",
-      "tag": "Etanol",
-      "data": "30/11/2026",
-      "titulo_en": "Gas station owned by businessman under investigation for links to the PCC sells gasoline with 57% ethanol"
-    },
-    {
-      "titulo": "Roraima deve receber usina de etanol de R$ 2 bilhões, afirma secretário",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/roraima-deve-receber-usina-de-etanol-de-r-2-bilhoes-afirma-secretario",
-      "tag": "Etanol",
-      "data": "27/11/2026",
-      "titulo_en": "Roraima set to receive R$2 billion ethanol plant, says secretary"
     }
   ]
 }
