@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-02T08:19:25.530459",
+  "atualizado": "2026-12-03T12:58:12.985142",
   "semana": "30/11 – 06/12/2026",
   "nacional": {
     "paridade": 70.9,
@@ -9,9 +9,9 @@
     "municipios_pesquisados": 26
   },
   "brent": {
-    "valor": 93.21,
-    "variacao": -1.67,
-    "data": "02/12/2026",
+    "valor": 91.05,
+    "variacao": -4.49,
+    "data": "03/12/2026",
     "fonte": "Yahoo Finance (ICE Brent)"
   },
   "etanol_paulinia": {
@@ -44,36 +44,36 @@
   ],
   "historico_brent": [
     {
-      "data": "12/10",
-      "valor": 105.69
+      "data": "13/10",
+      "valor": 106.06
     },
     {
-      "data": "19/10",
-      "valor": 108.79
+      "data": "20/10",
+      "valor": 108.82
     },
     {
-      "data": "26/10",
-      "valor": 113.88
+      "data": "27/10",
+      "valor": 115.32
     },
     {
-      "data": "03/11",
-      "valor": 103.6
+      "data": "04/11",
+      "valor": 94.62
     },
     {
-      "data": "10/11",
-      "valor": 91.49
+      "data": "11/11",
+      "valor": 92.76
     },
     {
-      "data": "17/11",
-      "valor": 93.14
+      "data": "18/11",
+      "valor": 91.95
     },
     {
-      "data": "24/11",
-      "valor": 91.4
+      "data": "25/11",
+      "valor": 94.61
     },
     {
-      "data": "02/12",
-      "valor": 93.21
+      "data": "03/12",
+      "valor": 91.05
     }
   ],
   "estados": [
@@ -235,16 +235,12 @@
     }
   ],
   "pln_diario": {
-    "data": "01/12/2026",
-    "valor_m3": 3081.5,
-    "valor_litro": 3.0815,
-    "anterior_litro": 3.0725,
-    "variacao_dia": 0.29,
+    "data": "02/12/2026",
+    "valor_m3": 3066.0,
+    "valor_litro": 3.066,
+    "anterior_litro": 3.0815,
+    "variacao_dia": -0.5,
     "historico": [
-      {
-        "data": "17/11/2026",
-        "valor_litro": 3.075
-      },
       {
         "data": "18/11/2026",
         "valor_litro": 3.0565
@@ -280,6 +276,10 @@
       {
         "data": "01/12/2026",
         "valor_litro": 3.0815
+      },
+      {
+        "data": "02/12/2026",
+        "valor_litro": 3.066
       }
     ],
     "fonte": "CEPEA/ESALQ/B3 — Indicador diário do etanol hidratado, posto Paulínia (SP)"
@@ -293,6 +293,38 @@
     "status": "ok"
   },
   "noticias": [
+    {
+      "titulo": "Estoques de etanol do Centro-Sul voltam a subir na primeira quinzena de novembro",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/estoques-de-etanol-do-centro-sul-voltam-a-subir-na-primeira-quinzena-de-novembro",
+      "tag": "Etanol",
+      "data": "03/12/2026",
+      "titulo_en": "Ethanol stocks in the Center-South rise again in the first half of November"
+    },
+    {
+      "titulo": "Be8 pretende iniciar produção de etanol em Passo Fundo (RS) até março de 2027",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/be8-pretende-iniciar-producao-de-etanol-em-passo-fundo-rs-ate-marco-de-2027",
+      "tag": "Etanol",
+      "data": "03/12/2026",
+      "titulo_en": "Be8 plans to start ethanol production in Passo Fundo (RS) by March 2027"
+    },
+    {
+      "titulo": "ANP lança canal para comunicação de casos de não conformidade",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/anp-lanca-canal-para-comunicacao-de-nao-conformidade",
+      "tag": "ANP",
+      "data": "03/12/2026",
+      "titulo_en": "ANP launches channel for reporting noncompliance cases"
+    },
+    {
+      "titulo": "Comissão da Câmara aprova uso obrigatório de etanol e outros renováveis na frota federal",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/comissao-da-camara-aprova-uso-obrigatorio-de-etanol-e-outros-renovaveis-na-frota-federal",
+      "tag": "Etanol",
+      "data": "03/12/2026",
+      "titulo_en": "House committee approves mandatory use of ethanol and other renewables in the federal fleet"
+    },
     {
       "titulo": "Há um mês para prazo do RenovaBio, distribuidoras atingem 59,7% da meta",
       "fonte": "NovaCana",
@@ -340,38 +372,6 @@
       "tag": "Etanol",
       "data": "02/12/2026",
       "titulo_en": "Agricultores dos EUA receberão auxílio para combustível apenas em 2027"
-    },
-    {
-      "titulo": "Brasil deve importar 704 milhões de litros de etanol nesta safra, diz StoneX",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/brasil-deve-importar-704-milhoes-de-litros-de-etanol-nesta-safra-diz-stonex",
-      "tag": "Etanol",
-      "data": "30/11/2026",
-      "titulo_en": "Brazil expected to import 704 million liters of ethanol this harvest, says StoneX"
-    },
-    {
-      "titulo": "Usinas do Centro-Sul devem deixar 40 milhões de toneladas de cana para a safra que vem",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/usinas-do-centro-sul-devem-deixar-40-milhoes-de-toneladas-de-cana-para-a-safra-que-vem",
-      "tag": "Produção",
-      "data": "30/11/2026",
-      "titulo_en": "Mills in the Center-South region are expected to leave 40 million tons of sugarcane for the upcoming harvest."
-    },
-    {
-      "titulo": "São Luiz, do grupo Quagliato, vence premiação dos canaviais mais eficientes de 2026",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/sao-luiz-do-grupo-quagliato-vence-premiacao-dos-canaviais-mais-eficientes-de-2026",
-      "tag": "Etanol",
-      "data": "30/11/2026",
-      "titulo_en": "São Luiz, part of the Quagliato Group, wins award for the most efficient sugarcane fields of 2026"
-    },
-    {
-      "titulo": "Moagem de cana será recorde em 2027/28 e produção de açúcar saltará, diz StoneX",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/moagem-de-cana-sera-recorde-em-2027-28-e-producao-de-acucar-saltara-diz-stonex",
-      "tag": "Produção",
-      "data": "30/11/2026",
-      "titulo_en": "Sugarcane crushing will reach record levels in 2027/28, and sugar production will surge, says StoneX"
     }
   ]
 }
