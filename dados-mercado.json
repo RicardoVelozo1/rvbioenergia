@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-03T12:58:12.985142",
+  "atualizado": "2026-12-04T19:30:01.360906",
   "semana": "30/11 – 06/12/2026",
   "nacional": {
     "paridade": 70.9,
@@ -9,9 +9,9 @@
     "municipios_pesquisados": 26
   },
   "brent": {
-    "valor": 91.05,
-    "variacao": -4.49,
-    "data": "03/12/2026",
+    "valor": 91.74,
+    "variacao": -1.29,
+    "data": "04/12/2026",
     "fonte": "Yahoo Finance (ICE Brent)"
   },
   "etanol_paulinia": {
@@ -44,36 +44,36 @@
   ],
   "historico_brent": [
     {
-      "data": "13/10",
-      "valor": 106.06
+      "data": "14/10",
+      "valor": 105.92
     },
     {
-      "data": "20/10",
-      "valor": 108.82
+      "data": "21/10",
+      "valor": 113.17
     },
     {
-      "data": "27/10",
-      "valor": 115.32
+      "data": "28/10",
+      "valor": 114.88
     },
     {
-      "data": "04/11",
-      "valor": 94.62
+      "data": "05/11",
+      "valor": 98.29
     },
     {
-      "data": "11/11",
-      "valor": 92.76
+      "data": "12/11",
+      "valor": 95.82
     },
     {
-      "data": "18/11",
-      "valor": 91.95
+      "data": "19/11",
+      "valor": 91.98
     },
     {
-      "data": "25/11",
-      "valor": 94.61
+      "data": "27/11",
+      "valor": 95.44
     },
     {
-      "data": "03/12",
-      "valor": 91.05
+      "data": "04/12",
+      "valor": 91.74
     }
   ],
   "estados": [
@@ -235,16 +235,12 @@
     }
   ],
   "pln_diario": {
-    "data": "02/12/2026",
-    "valor_m3": 3066.0,
-    "valor_litro": 3.066,
-    "anterior_litro": 3.0815,
-    "variacao_dia": -0.5,
+    "data": "03/12/2026",
+    "valor_m3": 3071.0,
+    "valor_litro": 3.071,
+    "anterior_litro": 3.066,
+    "variacao_dia": 0.16,
     "historico": [
-      {
-        "data": "18/11/2026",
-        "valor_litro": 3.0565
-      },
       {
         "data": "19/11/2026",
         "valor_litro": 3.083
@@ -280,6 +276,10 @@
       {
         "data": "02/12/2026",
         "valor_litro": 3.066
+      },
+      {
+        "data": "03/12/2026",
+        "valor_litro": 3.071
       }
     ],
     "fonte": "CEPEA/ESALQ/B3 — Indicador diário do etanol hidratado, posto Paulínia (SP)"
@@ -293,6 +293,70 @@
     "status": "ok"
   },
   "noticias": [
+    {
+      "titulo": "Organização Marítima Internacional (IMO) aprova fator de emissão para etanol de cana",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/organizacao-maritima-internacional-imo-aprova-fator-de-emissao-para-etanol-de-cana",
+      "tag": "Etanol",
+      "data": "04/12/2026",
+      "titulo_en": "International Maritime Organization (IMO) approves emission factor for sugarcane ethanol"
+    },
+    {
+      "titulo": "Desvio de metanol é tema de workshop na ANP",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/desvio-de-metanol-e-tema-de-workshop-da-anp",
+      "tag": "Etanol",
+      "data": "04/12/2026",
+      "titulo_en": "Methanol diversion is the topic of a workshop at the ANP"
+    },
+    {
+      "titulo": "ANP pretende regulamentar uso marítimo do etanol até março de 2027",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/anp-pretende-regulamentar-uso-maritimo-do-etanol-ate-marco-de-2027",
+      "tag": "Etanol",
+      "data": "04/12/2026",
+      "titulo_en": "ANP plans to regulate the maritime use of ethanol by March 2027"
+    },
+    {
+      "titulo": "Hedgepoint projeta moagem de 660 mi t de cana-de-açúcar no Centro-Sul em 2027/28",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/hedgepoint-projeta-moagem-de-660-mi-t-de-cana-de-acucar-no-centro-sul-em-2027-28",
+      "tag": "Produção",
+      "data": "04/12/2026",
+      "titulo_en": "Hedgepoint projects sugarcane crushing of 660 million tons in the Center-South in 2027/28"
+    },
+    {
+      "titulo": "Petróleo amplia queda com aumento da oferta dos EUA e interrupções no Oriente Médio",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/petroleo-amplia-queda-com-aumento-da-oferta-dos-eua-compensando-interrupcoes-no-oriente-medio",
+      "tag": "Brent",
+      "data": "04/12/2026",
+      "titulo_en": "Oil prices fall further due to increased US supply and disruptions in the Middle East"
+    },
+    {
+      "titulo": "Embrapa e UnB mapeiam diferentes configurações produtivas de usinas de cana no Brasil",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/embrapa-e-unb-mapeiam-diferentes-configuracoes-produtivas-de-usinas-de-cana-no-brasil",
+      "tag": "Produção",
+      "data": "04/12/2026",
+      "titulo_en": "Embrapa and UnB map different production configurations of sugarcane mills in Brazil"
+    },
+    {
+      "titulo": "El Niño pode causar quebra de 17,5% na safra de cana pernambucana, diz AFCP",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/el-nino-pode-causar-quebra-de-17-5-na-safra-de-cana-pernambucana-diz-afcp",
+      "tag": "Produção",
+      "data": "04/12/2026",
+      "titulo_en": "El Niño could cause a 17.5% drop in Pernambuco's sugarcane harvest, says AFCP"
+    },
+    {
+      "titulo": "Turquia e Brasil aparecem como principais importadores de diesel russo em novembro",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/turquia-e-brasil-aparecem-como-principais-importadores-de-diesel-russo-em-novembro",
+      "tag": "Etanol",
+      "data": "04/12/2026",
+      "titulo_en": "Turkey and Brazil emerge as top importers of Russian diesel in November"
+    },
     {
       "titulo": "Estoques de etanol do Centro-Sul voltam a subir na primeira quinzena de novembro",
       "fonte": "NovaCana",
@@ -308,70 +372,6 @@
       "tag": "Etanol",
       "data": "03/12/2026",
       "titulo_en": "Be8 plans to start ethanol production in Passo Fundo (RS) by March 2027"
-    },
-    {
-      "titulo": "ANP lança canal para comunicação de casos de não conformidade",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/anp-lanca-canal-para-comunicacao-de-nao-conformidade",
-      "tag": "ANP",
-      "data": "03/12/2026",
-      "titulo_en": "ANP launches channel for reporting noncompliance cases"
-    },
-    {
-      "titulo": "Comissão da Câmara aprova uso obrigatório de etanol e outros renováveis na frota federal",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/comissao-da-camara-aprova-uso-obrigatorio-de-etanol-e-outros-renovaveis-na-frota-federal",
-      "tag": "Etanol",
-      "data": "03/12/2026",
-      "titulo_en": "House committee approves mandatory use of ethanol and other renewables in the federal fleet"
-    },
-    {
-      "titulo": "Há um mês para prazo do RenovaBio, distribuidoras atingem 59,7% da meta",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/ha-um-mes-para-prazo-do-renovabio-distribuidoras-atingiram-59-7-da-meta",
-      "tag": "RenovaBio",
-      "data": "02/12/2026",
-      "titulo_en": "Há um mês para prazo do RenovaBio, distribuidoras atingem 59,7% da meta"
-    },
-    {
-      "titulo": "[Opinião] Manejo varietal contribui para a produtividade e eficiência na produção de cana",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/opiniao-manejo-varietal-contribui-para-a-produtividade-e-eficiencia-na-producao-de-cana",
-      "tag": "Produção",
-      "data": "02/12/2026",
-      "titulo_en": "[Opinião] Manejo varietal contribui para a produtividade e eficiência na produção de cana"
-    },
-    {
-      "titulo": "[Cepea] Produção limitada pelas chuvas sustenta preços do açúcar cristal no mercado paulista",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/cepea-oferta-limitada-pelas-chuvas-sustenta-precos-do-acucar-cristal-no-mercado-paulista",
-      "tag": "Produção",
-      "data": "02/12/2026",
-      "titulo_en": "[Cepea] Produção limitada pelas chuvas sustenta preços do açúcar cristal no mercado paulista"
-    },
-    {
-      "titulo": "[Cepea] Com oferta restrita, preços de anidro e hidratado avançam em novembro",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/etanol-hidratado-cai-0-21-e-anidro-sobe-0-97-na-semana-nas-usinas-paulistas",
-      "tag": "Etanol",
-      "data": "02/12/2026",
-      "titulo_en": "[Cepea] Com oferta restrita, preços de anidro e hidratado avançam em novembro"
-    },
-    {
-      "titulo": "Datagro prevê aumento na produção de etanol de cana do Centro-Sul em 2026/27",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/datagro-preve-aumento-na-producao-de-etanol-de-cana-do-centro-sul-em-2026-27",
-      "tag": "Etanol",
-      "data": "02/12/2026",
-      "titulo_en": "Datagro prevê aumento na produção de etanol de cana do Centro-Sul em 2026/27"
-    },
-    {
-      "titulo": "Agricultores dos EUA receberão auxílio para combustível apenas em 2027",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/agricultores-dos-eua-receberao-auxilio-para-combustivel-apenas-em-2027",
-      "tag": "Etanol",
-      "data": "02/12/2026",
-      "titulo_en": "Agricultores dos EUA receberão auxílio para combustível apenas em 2027"
     }
   ]
 }
