@@ -1,6 +1,6 @@
 {
-  "atualizado": "2026-12-04T19:30:01.360906",
-  "semana": "30/11 – 06/12/2026",
+  "atualizado": "2026-12-08T00:06:38.607417",
+  "semana": "07/12 – 13/12/2026",
   "nacional": {
     "paridade": 70.9,
     "etanol_medio": 4.7,
@@ -9,9 +9,9 @@
     "municipios_pesquisados": 26
   },
   "brent": {
-    "valor": 91.74,
-    "variacao": -1.29,
-    "data": "04/12/2026",
+    "valor": 89.4,
+    "variacao": -2.43,
+    "data": "07/12/2026",
     "fonte": "Yahoo Finance (ICE Brent)"
   },
   "etanol_paulinia": {
@@ -44,36 +44,36 @@
   ],
   "historico_brent": [
     {
-      "data": "14/10",
-      "valor": 105.92
+      "data": "15/10",
+      "valor": 109.86
     },
     {
-      "data": "21/10",
-      "valor": 113.17
+      "data": "22/10",
+      "valor": 116.72
     },
     {
-      "data": "28/10",
-      "valor": 114.88
+      "data": "29/10",
+      "valor": 117.64
     },
     {
-      "data": "05/11",
-      "valor": 98.29
+      "data": "06/11",
+      "valor": 98.32
     },
     {
-      "data": "12/11",
-      "valor": 95.82
+      "data": "13/11",
+      "valor": 95.84
     },
     {
-      "data": "19/11",
-      "valor": 91.98
+      "data": "20/11",
+      "valor": 92.57
     },
     {
-      "data": "27/11",
-      "valor": 95.44
+      "data": "30/11",
+      "valor": 95.66
     },
     {
-      "data": "04/12",
-      "valor": 91.74
+      "data": "07/12",
+      "valor": 89.4
     }
   ],
   "estados": [
@@ -235,20 +235,12 @@
     }
   ],
   "pln_diario": {
-    "data": "03/12/2026",
-    "valor_m3": 3071.0,
-    "valor_litro": 3.071,
-    "anterior_litro": 3.066,
-    "variacao_dia": 0.16,
+    "data": "07/12/2026",
+    "valor_m3": 3070.5,
+    "valor_litro": 3.0705,
+    "anterior_litro": 3.08,
+    "variacao_dia": -0.31,
     "historico": [
-      {
-        "data": "19/11/2026",
-        "valor_litro": 3.083
-      },
-      {
-        "data": "23/11/2026",
-        "valor_litro": 3.0875
-      },
       {
         "data": "24/11/2026",
         "valor_litro": 3.0845
@@ -280,19 +272,134 @@
       {
         "data": "03/12/2026",
         "valor_litro": 3.071
+      },
+      {
+        "data": "04/12/2026",
+        "valor_litro": 3.08
+      },
+      {
+        "data": "07/12/2026",
+        "valor_litro": 3.0705
       }
     ],
     "fonte": "CEPEA/ESALQ/B3 — Indicador diário do etanol hidratado, posto Paulínia (SP)"
   },
   "diagnostico_anp": {
-    "ed48": "download falhou: HTTP Error 404: Not Found",
-    "ed47": "download falhou: HTTP Error 404: Not Found",
-    "ed46": "download falhou: HTTP Error 404: Not Found"
+    "periodo": "29/11/2026 a 05/12/2026",
+    "linhas_São Paulo": [
+      "São Paulo 6,38",
+      "São Paulo 4,25",
+      "São Paulo 7,22",
+      "São Paulo 121,56"
+    ],
+    "linhas_Belo Horizonte": [
+      "Belo Horizonte 6,51",
+      "Belo Horizonte 4,55",
+      "Belo Horizonte 6,91",
+      "Belo Horizonte | R$ 6,91"
+    ],
+    "linhas_Rio de Janeiro": [
+      "Rio de Janeiro 6,49",
+      "Rio de Janeiro 4,89",
+      "Rio de Janeiro 7,04",
+      "Rio de Janeiro 99,08"
+    ],
+    "linhas_Curitiba": [
+      "Curitiba 6,93",
+      "Curitiba | R$ 6,93",
+      "Curitiba 4,93",
+      "Curitiba | R$ 4,93"
+    ],
+    "linhas_Porto Alegre": [
+      "Porto Alegre 6,14",
+      "Porto Alegre | R$ 6,14",
+      "Porto Alegre 4,68",
+      "Porto Alegre"
+    ],
+    "linhas_Salvador": [
+      "Salvador 6,32",
+      "Salvador 4,60",
+      "Salvador 7,47",
+      "Salvador 126,11"
+    ],
+    "linhas_Goiânia": [
+      "Goiânia 6,68",
+      "Goiânia 4,42",
+      "Goiânia",
+      "Goiânia 6,92"
+    ],
+    "linhas_Brasília": [
+      "Brasília 6,40",
+      "Brasília 4,34",
+      "Brasília | R$ 4,34",
+      "Brasília 7,27"
+    ],
+    "linhas_Florianópolis": [
+      "Florianópolis 6,43",
+      "Florianópolis | R$ 6,43",
+      "Florianópolis 4,72",
+      "Florianópolis 7,39"
+    ],
+    "linhas_Recife": [
+      "Recife 6,70",
+      "Recife 4,60",
+      "Recife 6,87",
+      "Recife | R$ 6,87"
+    ],
+    "ed49": "ok, 18473 chars; sem preço: []; trecho Macapá: Macapá 6,29 | Macapá 5,67 | Macapá | Macapá 7,25 | Macapá 126,45 | Macapá | R$ 126,45"
   },
   "diagnostico_pln": {
     "status": "ok"
   },
   "noticias": [
+    {
+      "titulo": "Exportação de etanol dispara para 251,71 mi L em novembro, alta anual de 295,5%",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/exportacao-de-etanol-dispara-para-251-71-mi-l-em-novembro-alta-anual-de-295-5",
+      "tag": "Etanol",
+      "data": "08/12/2026",
+      "titulo_en": "Exportação de etanol dispara para 251,71 mi L em novembro, alta anual de 295,5%"
+    },
+    {
+      "titulo": "Com margens apertadas no biodiesel, esmagadora “salva o ano” da Potencial",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/com-margens-apertadas-no-biodiesel-esmagadora-salva-o-ano-da-potencial",
+      "tag": "Etanol",
+      "data": "08/12/2026",
+      "titulo_en": "Com margens apertadas no biodiesel, esmagadora “salva o ano” da Potencial"
+    },
+    {
+      "titulo": "Preços nos postos: Etanol segue subindo, enquanto gasolina se estabiliza na média nacional",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/precos-nos-postos-etanol-segue-subindo-enquanto-gasolina-se-estabiliza-na-media-nacional",
+      "tag": "Etanol",
+      "data": "08/12/2026",
+      "titulo_en": "Preços nos postos: Etanol segue subindo, enquanto gasolina se estabiliza na média nacional"
+    },
+    {
+      "titulo": "Bunge vai encerrar trading de açúcar após vender usinas no Brasil",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/bunge-vai-encerrar-trading-de-acucar-apos-vender-usinas-no-brasil",
+      "tag": "Produção",
+      "data": "08/12/2026",
+      "titulo_en": "Bunge vai encerrar trading de açúcar após vender usinas no Brasil"
+    },
+    {
+      "titulo": "Brasil recebe primeira carga de etanol importado para lidar com estoques baixos, diz Argus",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/brasil-recebe-primeira-carga-de-etanol-importado-para-lidar-com-estoques-baixos-diz-argus",
+      "tag": "Etanol",
+      "data": "08/12/2026",
+      "titulo_en": "Brasil recebe primeira carga de etanol importado para lidar com estoques baixos, diz Argus"
+    },
+    {
+      "titulo": "Petróleo cai após queda no número de empregos e aumento nos estoques nos EUA",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/petroleo-cai-apos-queda-no-numero-de-empregos-e-aumento-nos-estoques-nos-eua",
+      "tag": "Brent",
+      "data": "08/12/2026",
+      "titulo_en": "Petróleo cai após queda no número de empregos e aumento nos estoques nos EUA"
+    },
     {
       "titulo": "Organização Marítima Internacional (IMO) aprova fator de emissão para etanol de cana",
       "fonte": "NovaCana",
@@ -324,54 +431,6 @@
       "tag": "Produção",
       "data": "04/12/2026",
       "titulo_en": "Hedgepoint projects sugarcane crushing of 660 million tons in the Center-South in 2027/28"
-    },
-    {
-      "titulo": "Petróleo amplia queda com aumento da oferta dos EUA e interrupções no Oriente Médio",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/petroleo-amplia-queda-com-aumento-da-oferta-dos-eua-compensando-interrupcoes-no-oriente-medio",
-      "tag": "Brent",
-      "data": "04/12/2026",
-      "titulo_en": "Oil prices fall further due to increased US supply and disruptions in the Middle East"
-    },
-    {
-      "titulo": "Embrapa e UnB mapeiam diferentes configurações produtivas de usinas de cana no Brasil",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/embrapa-e-unb-mapeiam-diferentes-configuracoes-produtivas-de-usinas-de-cana-no-brasil",
-      "tag": "Produção",
-      "data": "04/12/2026",
-      "titulo_en": "Embrapa and UnB map different production configurations of sugarcane mills in Brazil"
-    },
-    {
-      "titulo": "El Niño pode causar quebra de 17,5% na safra de cana pernambucana, diz AFCP",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/el-nino-pode-causar-quebra-de-17-5-na-safra-de-cana-pernambucana-diz-afcp",
-      "tag": "Produção",
-      "data": "04/12/2026",
-      "titulo_en": "El Niño could cause a 17.5% drop in Pernambuco's sugarcane harvest, says AFCP"
-    },
-    {
-      "titulo": "Turquia e Brasil aparecem como principais importadores de diesel russo em novembro",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/turquia-e-brasil-aparecem-como-principais-importadores-de-diesel-russo-em-novembro",
-      "tag": "Etanol",
-      "data": "04/12/2026",
-      "titulo_en": "Turkey and Brazil emerge as top importers of Russian diesel in November"
-    },
-    {
-      "titulo": "Estoques de etanol do Centro-Sul voltam a subir na primeira quinzena de novembro",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/estoques-de-etanol-do-centro-sul-voltam-a-subir-na-primeira-quinzena-de-novembro",
-      "tag": "Etanol",
-      "data": "03/12/2026",
-      "titulo_en": "Ethanol stocks in the Center-South rise again in the first half of November"
-    },
-    {
-      "titulo": "Be8 pretende iniciar produção de etanol em Passo Fundo (RS) até março de 2027",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/be8-pretende-iniciar-producao-de-etanol-em-passo-fundo-rs-ate-marco-de-2027",
-      "tag": "Etanol",
-      "data": "03/12/2026",
-      "titulo_en": "Be8 plans to start ethanol production in Passo Fundo (RS) by March 2027"
     }
   ]
 }
