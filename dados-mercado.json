@@ -1,17 +1,17 @@
 {
-  "atualizado": "2026-12-08T00:06:38.607417",
+  "atualizado": "2026-12-08T22:07:41.405156",
   "semana": "07/12 – 13/12/2026",
   "nacional": {
-    "paridade": 70.9,
-    "etanol_medio": 4.7,
-    "gasolina_media": 6.63,
-    "municipios_vantajosos": 11,
-    "municipios_pesquisados": 26
+    "paridade": 71.7,
+    "etanol_medio": 4.74,
+    "gasolina_media": 6.61,
+    "municipios_vantajosos": 10,
+    "municipios_pesquisados": 27
   },
   "brent": {
-    "valor": 89.4,
-    "variacao": -2.43,
-    "data": "07/12/2026",
+    "valor": 90.69,
+    "variacao": 0.89,
+    "data": "08/12/2026",
     "fonte": "Yahoo Finance (ICE Brent)"
   },
   "etanol_paulinia": {
@@ -44,164 +44,170 @@
   ],
   "historico_brent": [
     {
-      "data": "15/10",
-      "valor": 109.86
+      "data": "18/10",
+      "valor": 109.55
     },
     {
-      "data": "22/10",
-      "valor": 116.72
+      "data": "25/10",
+      "valor": 115.81
     },
     {
-      "data": "29/10",
-      "valor": 117.64
+      "data": "02/11",
+      "valor": 104.77
     },
     {
-      "data": "06/11",
-      "valor": 98.32
-    },
-    {
-      "data": "13/11",
-      "valor": 95.84
-    },
-    {
-      "data": "20/11",
+      "data": "09/11",
       "valor": 92.57
     },
     {
-      "data": "30/11",
-      "valor": 95.66
+      "data": "16/11",
+      "valor": 92.44
     },
     {
-      "data": "07/12",
-      "valor": 89.4
+      "data": "23/11",
+      "valor": 89.37
+    },
+    {
+      "data": "01/12",
+      "valor": 94.79
+    },
+    {
+      "data": "08/12",
+      "valor": 90.69
     }
   ],
   "estados": [
     {
       "uf": "AC",
       "nome": "Acre",
-      "etanol": 4.81,
-      "gasolina": 7.18
+      "etanol": 4.8,
+      "gasolina": 7.17
     },
     {
       "uf": "AL",
       "nome": "Alagoas",
       "etanol": 4.89,
-      "gasolina": 6.54
+      "gasolina": 6.52
+    },
+    {
+      "uf": "AP",
+      "nome": "Amapá",
+      "etanol": 5.67,
+      "gasolina": 6.29
     },
     {
       "uf": "AM",
       "nome": "Amazonas",
-      "etanol": 4.96,
-      "gasolina": 6.94
+      "etanol": 4.88,
+      "gasolina": 6.86
     },
     {
       "uf": "BA",
       "nome": "Bahia",
       "etanol": 4.6,
-      "gasolina": 6.4
+      "gasolina": 6.32
     },
     {
       "uf": "CE",
       "nome": "Ceará",
-      "etanol": 4.91,
-      "gasolina": 6.97
+      "etanol": 4.85,
+      "gasolina": 6.91
     },
     {
       "uf": "DF",
       "nome": "Distrito Federal",
-      "etanol": 4.44,
-      "gasolina": 6.49
+      "etanol": 4.34,
+      "gasolina": 6.4
     },
     {
       "uf": "ES",
       "nome": "Espírito Santo",
-      "etanol": 4.78,
-      "gasolina": 6.24
+      "etanol": 4.75,
+      "gasolina": 6.27
     },
     {
       "uf": "GO",
       "nome": "Goiás",
-      "etanol": 4.46,
-      "gasolina": 6.73
+      "etanol": 4.42,
+      "gasolina": 6.68
     },
     {
       "uf": "MA",
       "nome": "Maranhão",
-      "etanol": 4.82,
-      "gasolina": 6.22
+      "etanol": 4.8,
+      "gasolina": 6.07
     },
     {
       "uf": "MT",
       "nome": "Mato Grosso",
-      "etanol": 4.25,
-      "gasolina": 6.92
+      "etanol": 4.3,
+      "gasolina": 6.88
     },
     {
       "uf": "MS",
       "nome": "Mato Grosso do Sul",
-      "etanol": 4.04,
-      "gasolina": 6.26
+      "etanol": 4.09,
+      "gasolina": 6.29
     },
     {
       "uf": "MG",
       "nome": "Minas Gerais",
-      "etanol": 4.53,
-      "gasolina": 6.49
+      "etanol": 4.55,
+      "gasolina": 6.51
     },
     {
       "uf": "PA",
       "nome": "Pará",
-      "etanol": 4.5,
-      "gasolina": 6.37
+      "etanol": 4.44,
+      "gasolina": 6.31
     },
     {
       "uf": "PB",
       "nome": "Paraíba",
-      "etanol": 4.31,
+      "etanol": 4.3,
       "gasolina": 6.2
     },
     {
       "uf": "PR",
       "nome": "Paraná",
-      "etanol": 4.76,
-      "gasolina": 6.82
+      "etanol": 4.93,
+      "gasolina": 6.93
     },
     {
       "uf": "PE",
       "nome": "Pernambuco",
-      "etanol": 4.64,
-      "gasolina": 6.75
+      "etanol": 4.6,
+      "gasolina": 6.7
     },
     {
       "uf": "PI",
       "nome": "Piauí",
-      "etanol": 4.83,
-      "gasolina": 6.68
+      "etanol": 4.69,
+      "gasolina": 6.53
     },
     {
       "uf": "RJ",
       "nome": "Rio de Janeiro",
-      "etanol": 4.85,
-      "gasolina": 6.5
+      "etanol": 4.89,
+      "gasolina": 6.49
     },
     {
       "uf": "RN",
       "nome": "Rio Grande do Norte",
-      "etanol": 4.71,
-      "gasolina": 6.21
+      "etanol": 4.66,
+      "gasolina": 6.12
     },
     {
       "uf": "RS",
       "nome": "Rio Grande do Sul",
-      "etanol": 4.6,
-      "gasolina": 5.84
+      "etanol": 4.68,
+      "gasolina": 6.14
     },
     {
       "uf": "RO",
       "nome": "Rondônia",
-      "etanol": 5.06,
-      "gasolina": 7.51
+      "etanol": 5.12,
+      "gasolina": 7.49
     },
     {
       "uf": "RR",
@@ -212,39 +218,35 @@
     {
       "uf": "SC",
       "nome": "Santa Catarina",
-      "etanol": 4.71,
-      "gasolina": 6.33
+      "etanol": 4.72,
+      "gasolina": 6.43
     },
     {
       "uf": "SP",
       "nome": "São Paulo",
-      "etanol": 4.19,
-      "gasolina": 6.34
+      "etanol": 4.25,
+      "gasolina": 6.38
     },
     {
       "uf": "SE",
       "nome": "Sergipe",
       "etanol": 5.11,
-      "gasolina": 6.85
+      "gasolina": 6.84
     },
     {
       "uf": "TO",
       "nome": "Tocantins",
-      "etanol": 5.05,
-      "gasolina": 7.04
+      "etanol": 5.16,
+      "gasolina": 7.07
     }
   ],
   "pln_diario": {
-    "data": "07/12/2026",
-    "valor_m3": 3070.5,
-    "valor_litro": 3.0705,
-    "anterior_litro": 3.08,
-    "variacao_dia": -0.31,
+    "data": "08/12/2026",
+    "valor_m3": 3073.0,
+    "valor_litro": 3.073,
+    "anterior_litro": 3.0705,
+    "variacao_dia": 0.08,
     "historico": [
-      {
-        "data": "24/11/2026",
-        "valor_litro": 3.0845
-      },
       {
         "data": "25/11/2026",
         "valor_litro": 3.0835
@@ -280,6 +282,10 @@
       {
         "data": "07/12/2026",
         "valor_litro": 3.0705
+      },
+      {
+        "data": "08/12/2026",
+        "valor_litro": 3.073
       }
     ],
     "fonte": "CEPEA/ESALQ/B3 — Indicador diário do etanol hidratado, posto Paulínia (SP)"
@@ -401,36 +407,36 @@
       "titulo_en": "Petróleo cai após queda no número de empregos e aumento nos estoques nos EUA"
     },
     {
-      "titulo": "Organização Marítima Internacional (IMO) aprova fator de emissão para etanol de cana",
+      "titulo": "Lei autoriza ANP a usar notas fiscais no combate a fraudes em combustíveis",
       "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/organizacao-maritima-internacional-imo-aprova-fator-de-emissao-para-etanol-de-cana",
-      "tag": "Etanol",
-      "data": "04/12/2026",
-      "titulo_en": "International Maritime Organization (IMO) approves emission factor for sugarcane ethanol"
+      "url": "https://www.novacana.com/noticias/lei-autoriza-anp-a-usar-notas-fiscais-no-combate-a-fraudes-em-combustiveis",
+      "tag": "ANP",
+      "data": "08/12/2026",
+      "titulo_en": "Law authorizes ANP to use invoices to combat fuel fraud"
     },
     {
-      "titulo": "Desvio de metanol é tema de workshop na ANP",
+      "titulo": "Usina São Manoel participa de projeto para produção de biogás a partir de resíduos",
       "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/desvio-de-metanol-e-tema-de-workshop-da-anp",
-      "tag": "Etanol",
-      "data": "04/12/2026",
-      "titulo_en": "Methanol diversion is the topic of a workshop at the ANP"
-    },
-    {
-      "titulo": "ANP pretende regulamentar uso marítimo do etanol até março de 2027",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/anp-pretende-regulamentar-uso-maritimo-do-etanol-ate-marco-de-2027",
-      "tag": "Etanol",
-      "data": "04/12/2026",
-      "titulo_en": "ANP plans to regulate the maritime use of ethanol by March 2027"
-    },
-    {
-      "titulo": "Hedgepoint projeta moagem de 660 mi t de cana-de-açúcar no Centro-Sul em 2027/28",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/hedgepoint-projeta-moagem-de-660-mi-t-de-cana-de-acucar-no-centro-sul-em-2027-28",
+      "url": "https://www.novacana.com/noticias/usina-sao-manoel-participa-de-projeto-para-producao-de-biogas-a-partir-de-residuos",
       "tag": "Produção",
-      "data": "04/12/2026",
-      "titulo_en": "Hedgepoint projects sugarcane crushing of 660 million tons in the Center-South in 2027/28"
+      "data": "08/12/2026",
+      "titulo_en": "São Manoel Mill participates in a project to produce biogas from waste"
+    },
+    {
+      "titulo": "Primeiros olhares para 2027/28: 13 empresas estimam 654,37 milhões de toneladas de cana",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/primeiros-olhares-para-2027-28-13-empresas-estimam-654-37-milhoes-de-toneladas-de-cana",
+      "tag": "Etanol",
+      "data": "08/12/2026",
+      "titulo_en": "First look at 2027/28: 13 companies estimate 654.37 million tons of sugarcane"
+    },
+    {
+      "titulo": "[Cepea] Oferta restrita sustenta alta dos preços do açúcar no mercado paulista",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/cepea-oferta-restrita-sustenta-alta-dos-precos-do-acucar-no-mercado-paulista",
+      "tag": "Etanol",
+      "data": "08/12/2026",
+      "titulo_en": "[Cepea] Limited supply sustains high sugar prices in the São Paulo market"
     }
   ]
 }
