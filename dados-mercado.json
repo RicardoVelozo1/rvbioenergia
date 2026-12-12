@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-11T03:57:43.953598",
+  "atualizado": "2026-12-12T03:48:50.121587",
   "semana": "07/12 – 13/12/2026",
   "nacional": {
     "paridade": 71.7,
@@ -9,9 +9,9 @@
     "municipios_pesquisados": 27
   },
   "brent": {
-    "valor": 88.34,
-    "variacao": -2.04,
-    "data": "10/12/2026",
+    "valor": 83.04,
+    "variacao": -7.92,
+    "data": "11/12/2026",
     "fonte": "Yahoo Finance (ICE Brent)"
   },
   "etanol_paulinia": {
@@ -72,8 +72,8 @@
       "valor": 91.63
     },
     {
-      "data": "10/12",
-      "valor": 88.34
+      "data": "11/12",
+      "valor": 83.04
     }
   ],
   "estados": [
@@ -241,16 +241,12 @@
     }
   ],
   "pln_diario": {
-    "data": "10/12/2026",
-    "valor_m3": 3107.0,
-    "valor_litro": 3.107,
-    "anterior_litro": 3.0705,
-    "variacao_dia": 1.19,
+    "data": "11/12/2026",
+    "valor_m3": 3135.0,
+    "valor_litro": 3.135,
+    "anterior_litro": 3.107,
+    "variacao_dia": 0.9,
     "historico": [
-      {
-        "data": "27/11/2026",
-        "valor_litro": 3.0825
-      },
       {
         "data": "30/11/2026",
         "valor_litro": 3.0725
@@ -286,11 +282,16 @@
       {
         "data": "10/12/2026",
         "valor_litro": 3.107
+      },
+      {
+        "data": "11/12/2026",
+        "valor_litro": 3.135
       }
     ],
     "fonte": "CEPEA/ESALQ/B3 — Indicador diário do etanol hidratado, posto Paulínia (SP)"
   },
   "diagnostico_anp": {
+    "ed50": "download falhou: HTTP Error 404: Not Found",
     "periodo": "29/11/2026 a 05/12/2026",
     "linhas_São Paulo": [
       "São Paulo 6,38",
@@ -359,6 +360,54 @@
   },
   "noticias": [
     {
+      "titulo": "Usinas da Cocal e S. Martinho recebem autorização da ANP para emissão de CGOBs",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/usinas-da-cocal-recebem-autorizacao-da-anp-para-emissao-de-cgobs",
+      "tag": "Produção",
+      "data": "12/12/2026",
+      "titulo_en": "Cocal and S. Martinho mills receive ANP authorization to issue CGOBs"
+    },
+    {
+      "titulo": "Governo vai atuar para retirar do parecer da PEC do ajuste fiscal manobra com recursos do petróleo",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/governo-vai-atuar-para-retirar-do-parecer-da-pec-do-ajuste-fiscal-manobra-com-recursos-do-petroleo",
+      "tag": "Brent",
+      "data": "12/12/2026",
+      "titulo_en": "Government to take action to remove the oil revenue maneuver from the fiscal adjustment constitutional amendment proposal"
+    },
+    {
+      "titulo": "Fazenda estima que impacto da prorrogação da desoneração de combustíveis é de R$ 1,844 bilhão",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/fazenda-estima-que-impacto-da-prorrogacao-da-desoneracao-combustiveis-e-de-r-1-844-bilhao",
+      "tag": "Etanol",
+      "data": "12/12/2026",
+      "titulo_en": "The Ministry of Finance estimates that the impact of extending the fuel tax exemption will be R$1.844 billion"
+    },
+    {
+      "titulo": "Potencial recebe autorização da ANP para construir dutos entre Lapa e Araucária",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/potencial-recebe-autorizacao-da-anp-para-construir-dutos-entre-lapa-e-araucaria",
+      "tag": "ANP",
+      "data": "12/12/2026",
+      "titulo_en": "Potencial receives ANP authorization to build pipelines between Lapa and Araucária"
+    },
+    {
+      "titulo": "Raízen inicia venda de negócio de distribuição de combustível e lubrificantes, dizem fontes",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/raizen-inicia-venda-de-negocio-de-distribuicao-de-combustivel-e-lubrificantes-dizem-fontes",
+      "tag": "Etanol",
+      "data": "12/12/2026",
+      "titulo_en": "Raízen begins sale of fuel and lubricants distribution business, sources say"
+    },
+    {
+      "titulo": "Petróleo Brent fecha em alta diante de preocupações com ataques a petroleiros",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/petroleo-brent-fecha-em-alta-diante-de-preocupacoes-com-ataques-a-petroleiros",
+      "tag": "Brent",
+      "data": "12/12/2026",
+      "titulo_en": "Brent crude oil closes higher amid concerns over attacks on oil tankers"
+    },
+    {
       "titulo": "Senado aprova ampliação da proteção para cultivares de cana e espécies florestais",
       "fonte": "NovaCana",
       "url": "https://www.novacana.com/noticias/senado-aprova-ampliacao-da-protecao-para-cultivares-de-cana-e-especies-florestais",
@@ -389,54 +438,6 @@
       "tag": "Produção",
       "data": "11/12/2026",
       "titulo_en": "Pitangueiras forecasts record crushing of 4.1 million tons in 2026/27"
-    },
-    {
-      "titulo": "Milho em Mato Grosso deve ocupar 7,56 milhões de hectares com avanço das usinas de etanol",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/milho-em-mato-grosso-deve-ocupar-7-56-milhoes-de-hectares-com-avanco-das-usinas-de-etanol",
-      "tag": "Etanol",
-      "data": "11/12/2026",
-      "titulo_en": "Corn in Mato Grosso is expected to cover 7.56 million hectares with the expansion of ethanol plants"
-    },
-    {
-      "titulo": "[Gráficos] Quatro levantamentos mostram evolução da safra de cana-de-açúcar 2026/27",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/graficos-quatro-levantamentos-mostram-evolucao-da-safra-de-cana-de-acucar-2026-27",
-      "tag": "Produção",
-      "data": "11/12/2026",
-      "titulo_en": "[Charts] Four surveys show the progress of the 2026/27 sugarcane harvest"
-    },
-    {
-      "titulo": "Petróleo fecha com queda de US$ 1 após forte aumento nos estoques dos EUA",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/petroleo-fecha-com-queda-de-us-1-apos-forte-aumento-nos-estoques-dos-eua",
-      "tag": "Brent",
-      "data": "11/12/2026",
-      "titulo_en": "Oil closes down $1 after sharp rise in U.S. inventories"
-    },
-    {
-      "titulo": "Governo prorroga até 31 de dezembro desoneração da gasolina e do etanol",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/governo-prorroga-ate-31-de-dezembro-desoneracao-da-gasolina-e-do-etanol",
-      "tag": "Etanol",
-      "data": "11/12/2026",
-      "titulo_en": "Government extends tax relief on gasoline and ethanol until December 31"
-    },
-    {
-      "titulo": "Exportação de etanol dispara para 251,71 mi L em novembro, alta anual de 295,5%",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/exportacao-de-etanol-dispara-para-251-71-mi-l-em-novembro-alta-anual-de-295-5",
-      "tag": "Etanol",
-      "data": "08/12/2026",
-      "titulo_en": "Exportação de etanol dispara para 251,71 mi L em novembro, alta anual de 295,5%"
-    },
-    {
-      "titulo": "Com margens apertadas no biodiesel, esmagadora “salva o ano” da Potencial",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/com-margens-apertadas-no-biodiesel-esmagadora-salva-o-ano-da-potencial",
-      "tag": "Etanol",
-      "data": "08/12/2026",
-      "titulo_en": "Com margens apertadas no biodiesel, esmagadora “salva o ano” da Potencial"
     }
   ]
 }
