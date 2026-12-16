@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-16T04:53:43.895083",
+  "atualizado": "2026-12-16T20:04:30.542511",
   "semana": "14/12 – 20/12/2026",
   "nacional": {
     "paridade": 71.9,
@@ -9,9 +9,9 @@
     "municipios_pesquisados": 27
   },
   "brent": {
-    "valor": 82.49,
-    "variacao": -0.82,
-    "data": "15/12/2026",
+    "valor": 84.84,
+    "variacao": 2.01,
+    "data": "16/12/2026",
     "fonte": "Yahoo Finance (ICE Brent)"
   },
   "etanol_paulinia": {
@@ -72,8 +72,8 @@
       "valor": 89.7
     },
     {
-      "data": "15/12",
-      "valor": 82.49
+      "data": "16/12",
+      "valor": 84.84
     }
   ],
   "estados": [
