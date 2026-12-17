@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-16T20:04:30.542511",
+  "atualizado": "2026-12-17T16:59:13.045331",
   "semana": "14/12 – 20/12/2026",
   "nacional": {
     "paridade": 71.9,
@@ -9,9 +9,9 @@
     "municipios_pesquisados": 27
   },
   "brent": {
-    "valor": 84.84,
-    "variacao": 2.01,
-    "data": "16/12/2026",
+    "valor": 87.64,
+    "variacao": 1.69,
+    "data": "17/12/2026",
     "fonte": "Yahoo Finance (ICE Brent)"
   },
   "etanol_paulinia": {
@@ -44,36 +44,36 @@
   ],
   "historico_brent": [
     {
-      "data": "26/10",
-      "valor": 113.88
+      "data": "27/10",
+      "valor": 115.32
     },
     {
-      "data": "03/11",
-      "valor": 103.6
+      "data": "04/11",
+      "valor": 94.62
     },
     {
-      "data": "10/11",
-      "valor": 91.49
+      "data": "11/11",
+      "valor": 92.76
     },
     {
-      "data": "17/11",
-      "valor": 93.14
+      "data": "18/11",
+      "valor": 91.95
     },
     {
-      "data": "24/11",
-      "valor": 91.4
+      "data": "25/11",
+      "valor": 94.61
     },
     {
-      "data": "02/12",
-      "valor": 95.33
+      "data": "03/12",
+      "valor": 92.94
     },
     {
-      "data": "09/12",
-      "valor": 89.7
+      "data": "10/12",
+      "valor": 90.18
     },
     {
-      "data": "16/12",
-      "valor": 84.84
+      "data": "17/12",
+      "valor": 87.64
     }
   ],
   "estados": [
@@ -241,16 +241,12 @@
     }
   ],
   "pln_diario": {
-    "data": "15/12/2026",
-    "valor_m3": 3180.5,
-    "valor_litro": 3.1805,
-    "anterior_litro": 3.1475,
-    "variacao_dia": 1.05,
+    "data": "16/12/2026",
+    "valor_m3": 3183.0,
+    "valor_litro": 3.183,
+    "anterior_litro": 3.1805,
+    "variacao_dia": 0.08,
     "historico": [
-      {
-        "data": "02/12/2026",
-        "valor_litro": 3.066
-      },
       {
         "data": "03/12/2026",
         "valor_litro": 3.071
@@ -286,6 +282,10 @@
       {
         "data": "15/12/2026",
         "valor_litro": 3.1805
+      },
+      {
+        "data": "16/12/2026",
+        "valor_litro": 3.183
       }
     ],
     "fonte": "CEPEA/ESALQ/B3 — Indicador diário do etanol hidratado, posto Paulínia (SP)"
@@ -360,84 +360,84 @@
   },
   "noticias": [
     {
+      "titulo": "Da cana-de-açúcar ao pó de rocha: como o Brasil pode liderar a remoção de carbono",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/da-cana-de-acucar-ao-po-de-rocha-como-o-brasil-pode-liderar-a-remocao-de-carbono",
+      "tag": "RenovaBio",
+      "data": "17/12/2026",
+      "titulo_en": "From sugarcane to rock dust: How Brazil can lead the way in carbon removal"
+    },
+    {
+      "titulo": "Déficit global de açúcar aumenta e etanol ganha força na entressafra",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/deficit-global-de-acucar-aumenta-e-etanol-ganha-forca-na-entressafra",
+      "tag": "Etanol",
+      "data": "17/12/2026",
+      "titulo_en": "Global sugar deficit widens, and ethanol gains momentum in the off-season"
+    },
+    {
+      "titulo": "Barril do petróleo deve seguir caro em 2027, alerta consultoria Gavekal",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/barril-do-petroleo-deve-seguir-caro-em-2027-alerta-consultoria-gavekal",
+      "tag": "Brent",
+      "data": "17/12/2026",
+      "titulo_en": "Oil barrel prices expected to remain high in 2027, warns Gavekal consultancy"
+    },
+    {
+      "titulo": "Impostos sobre os combustíveis mudam em janeiro",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/impostos-sobre-os-combustiveis-mudam-em-janeiro",
+      "tag": "Etanol",
+      "data": "17/12/2026",
+      "titulo_en": "Fuel taxes change in January"
+    },
+    {
+      "titulo": "Raízen inicia avaliação de sócios na distribuição de combustíveis e lubrificantes",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/raizen-inicia-avaliacao-de-socios-na-distribuicao-de-combustiveis-e-lubrificantes",
+      "tag": "Etanol",
+      "data": "17/12/2026",
+      "titulo_en": "Raízen begins evaluation of partners in fuel and lubricant distribution"
+    },
+    {
+      "titulo": "Cerco ao uso do setor de combustíveis pelo crime organizado desloca crime para etanol hidratado",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/cerco-ao-uso-do-setor-de-combustiveis-pelo-crime-organizado-desloca-crime-para-etanol-hidratado",
+      "tag": "Etanol",
+      "data": "17/12/2026",
+      "titulo_en": "Crackdown on organized crime's use of the fuel sector shifts crime to hydrous ethanol"
+    },
+    {
+      "titulo": "Governo prorroga por dois meses imposto sobre exportação de petróleo",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/governo-prorroga-por-dois-meses-imposto-sobre-exportacao-de-petroleo",
+      "tag": "Brent",
+      "data": "17/12/2026",
+      "titulo_en": "Government extends oil export tax by two months"
+    },
+    {
+      "titulo": "Com clima no radar, São Martinho encerra moagem de cana abaixo do esperado",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/com-clima-no-radar-sao-martinho-encerra-moagem-de-cana-abaixo-do-esperado",
+      "tag": "Produção",
+      "data": "17/12/2026",
+      "titulo_en": "With the weather on the radar, São Martinho ends sugarcane milling below expectations"
+    },
+    {
+      "titulo": "Brasil atrai investimentos bilionários na produção de biocombustíveis",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/brasil-atrai-investimentos-bilionarios-na-producao-de-biocombustiveis",
+      "tag": "Produção",
+      "data": "17/12/2026",
+      "titulo_en": "Brazil attracts billions in investments for biofuel production"
+    },
+    {
       "titulo": "Estoques de etanol do Centro-Sul eram de 7,76 bi L em 1º de dezembro, com quedas anual e quinzenal",
       "fonte": "NovaCana",
       "url": "https://www.novacana.com/noticias/estoques-de-etanol-do-centro-sul-somam-7-76-bi-l-em-1-de-dezembro-com-quedas-anual-e-quinzenal",
       "tag": "Etanol",
       "data": "16/12/2026",
       "titulo_en": "Ethanol stocks in the Center-South region stood at 7.76 billion liters on December 1, with year-on-year and biweekly declines"
-    },
-    {
-      "titulo": "Das dez cidades que mais produziram cana em 2025, quatro são paulistas",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/das-dez-cidades-que-mais-produziram-cana-em-2025-quatro-sao-paulistas",
-      "tag": "Etanol",
-      "data": "16/12/2026",
-      "titulo_en": "Four of the ten cities that produced the most sugarcane in 2025 are in São Paulo"
-    },
-    {
-      "titulo": "Embrapa desenvolve inventário nacional da produção de etanol de milho com dados de dez usinas",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/embrapa-desenvolve-inventario-nacional-da-producao-de-etanol-de-milho-com-dados-de-dez-usinas",
-      "tag": "Etanol",
-      "data": "16/12/2026",
-      "titulo_en": "Embrapa develops national inventory of corn ethanol production with data from ten plants"
-    },
-    {
-      "titulo": "Petrobras recebe R$ 9,7 bilhões de programas de subvenção ao diesel e gasolina",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/petrobras-recebe-r-9-7-bilhoes-de-programas-de-subvencao-ao-diesel-e-gasolina",
-      "tag": "Etanol",
-      "data": "16/12/2026",
-      "titulo_en": "Petrobras receives R$9.7 billion from diesel and gasoline subsidy programs"
-    },
-    {
-      "titulo": "Usinas de etanol puxam expansão do plantio de milho em MT, que deve ocupar 7,56 milhões de ha",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/usinas-de-etanol-puxam-expansao-do-plantio-de-milho-em-mt-que-deve-ocupar-7-56-milhoes-de-ha",
-      "tag": "Etanol",
-      "data": "16/12/2026",
-      "titulo_en": "Ethanol plants drive expansion of corn planting in Mato Grosso, which is expected to cover 7.56 million hectares"
-    },
-    {
-      "titulo": "Custo médio dos produtos sucroenergéticos vendidos em 2025/26 foi de R$ 330,72/t",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/custo-medio-dos-produtos-sucroenergeticos-vendidos-em-2025-26-foi-de-r-330-72-t",
-      "tag": "Etanol",
-      "data": "16/12/2026",
-      "titulo_en": "The average cost of sugar-energy products sold in 2025/26 was R$ 330.72/t"
-    },
-    {
-      "titulo": "Porto de Santos regulamenta abastecimento de navios com etanol; veja o que muda",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/porto-de-santos-regulamenta-abastecimento-de-navios-com-etanol-veja-o-que-muda",
-      "tag": "Etanol",
-      "data": "16/12/2026",
-      "titulo_en": "Port of Santos regulates the supply of ethanol to ships; see what's changing"
-    },
-    {
-      "titulo": "Trump afirma que está trabalhando em acordo de petróleo com a China",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/trump-afirma-que-esta-trabalhando-em-acordo-de-petroleo-com-a-china",
-      "tag": "Brent",
-      "data": "16/12/2026",
-      "titulo_en": "Trump says he is working on an oil deal with China"
-    },
-    {
-      "titulo": "Navio com diesel russo que seguia para os EUA muda rota e deve descarregar no Brasil",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/navio-com-diesel-russo-que-seguia-para-os-eua-muda-rota-e-deve-descarregar-no-brasil",
-      "tag": "Etanol",
-      "data": "16/12/2026",
-      "titulo_en": "Ship carrying Russian diesel bound for the US changes course and is expected to unload in Brazil"
-    },
-    {
-      "titulo": "[Cepea] Estoques reduzidos de açúcar cristal de melhor qualidade sustentam preços",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/cepea-estoques-reduzidos-de-acucar-cristal-de-melhor-qualidade-sustentam-precos",
-      "tag": "Etanol",
-      "data": "16/12/2026",
-      "titulo_en": "[Cepea] Reduced stocks of higher-quality granulated sugar are sustaining prices"
     }
   ]
 }
