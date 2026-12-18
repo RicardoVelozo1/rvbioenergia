@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-17T16:59:13.045331",
+  "atualizado": "2026-12-18T16:31:28.651572",
   "semana": "14/12 – 20/12/2026",
   "nacional": {
     "paridade": 71.9,
@@ -9,9 +9,9 @@
     "municipios_pesquisados": 27
   },
   "brent": {
-    "valor": 87.64,
-    "variacao": 1.69,
-    "data": "17/12/2026",
+    "valor": 87.9,
+    "variacao": -1.96,
+    "data": "18/12/2026",
     "fonte": "Yahoo Finance (ICE Brent)"
   },
   "etanol_paulinia": {
@@ -44,36 +44,36 @@
   ],
   "historico_brent": [
     {
-      "data": "27/10",
-      "valor": 115.32
+      "data": "28/10",
+      "valor": 114.88
     },
     {
-      "data": "04/11",
-      "valor": 94.62
+      "data": "05/11",
+      "valor": 98.29
     },
     {
-      "data": "11/11",
-      "valor": 92.76
+      "data": "12/11",
+      "valor": 95.82
     },
     {
-      "data": "18/11",
-      "valor": 91.95
+      "data": "19/11",
+      "valor": 91.98
     },
     {
-      "data": "25/11",
-      "valor": 94.61
+      "data": "27/11",
+      "valor": 95.44
     },
     {
-      "data": "03/12",
-      "valor": 92.94
+      "data": "04/12",
+      "valor": 91.63
     },
     {
-      "data": "10/12",
-      "valor": 90.18
+      "data": "11/12",
+      "valor": 84.77
     },
     {
-      "data": "17/12",
-      "valor": 87.64
+      "data": "18/12",
+      "valor": 87.9
     }
   ],
   "estados": [
@@ -241,16 +241,12 @@
     }
   ],
   "pln_diario": {
-    "data": "16/12/2026",
-    "valor_m3": 3183.0,
-    "valor_litro": 3.183,
-    "anterior_litro": 3.1805,
-    "variacao_dia": 0.08,
+    "data": "17/12/2026",
+    "valor_m3": 3182.0,
+    "valor_litro": 3.182,
+    "anterior_litro": 3.183,
+    "variacao_dia": -0.03,
     "historico": [
-      {
-        "data": "03/12/2026",
-        "valor_litro": 3.071
-      },
       {
         "data": "04/12/2026",
         "valor_litro": 3.08
@@ -286,6 +282,10 @@
       {
         "data": "16/12/2026",
         "valor_litro": 3.183
+      },
+      {
+        "data": "17/12/2026",
+        "valor_litro": 3.182
       }
     ],
     "fonte": "CEPEA/ESALQ/B3 — Indicador diário do etanol hidratado, posto Paulínia (SP)"
@@ -360,6 +360,38 @@
   },
   "noticias": [
     {
+      "titulo": "Unidade Paulicéia encerra safra 2026/27 com moagem superior a 2,1 milhões de toneladas",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/unidade-pauliceia-encerra-safra-2026-27-com-moagem-superior-a-2-1-milhoes-de-toneladas",
+      "tag": "Produção",
+      "data": "18/12/2026",
+      "titulo_en": "Unidade Paulicéia encerra safra 2026/27 com moagem superior a 2,1 milhões de toneladas"
+    },
+    {
+      "titulo": "[Retrospectiva 2026] As reportagens que marcaram o setor sucroenergético neste ano",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/retrospectiva-2026-as-reportagens-que-marcaram-o-setor-sucroenergetico-neste-ano",
+      "tag": "Etanol",
+      "data": "18/12/2026",
+      "titulo_en": "[Retrospectiva 2026] As reportagens que marcaram o setor sucroenergético neste ano"
+    },
+    {
+      "titulo": "Estudo da EPE aponta demanda de 165,2 bilhões de litros de combustíveis em 2026",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/estudo-da-epe-aponta-demanda-de-165-2-bilhoes-de-litros-de-combustiveis-em-2026",
+      "tag": "Etanol",
+      "data": "18/12/2026",
+      "titulo_en": "Estudo da EPE aponta demanda de 165,2 bilhões de litros de combustíveis em 2026"
+    },
+    {
+      "titulo": "Petróleo fecha com alta de 4% após ataques a navios no Oriente Médio",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/petroleo-fecha-com-alta-de-4-apos-ataques-a-navios-no-oriente-medio",
+      "tag": "Brent",
+      "data": "18/12/2026",
+      "titulo_en": "Petróleo fecha com alta de 4% após ataques a navios no Oriente Médio"
+    },
+    {
       "titulo": "Da cana-de-açúcar ao pó de rocha: como o Brasil pode liderar a remoção de carbono",
       "fonte": "NovaCana",
       "url": "https://www.novacana.com/noticias/da-cana-de-acucar-ao-po-de-rocha-como-o-brasil-pode-liderar-a-remocao-de-carbono",
@@ -406,38 +438,6 @@
       "tag": "Etanol",
       "data": "17/12/2026",
       "titulo_en": "Crackdown on organized crime's use of the fuel sector shifts crime to hydrous ethanol"
-    },
-    {
-      "titulo": "Governo prorroga por dois meses imposto sobre exportação de petróleo",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/governo-prorroga-por-dois-meses-imposto-sobre-exportacao-de-petroleo",
-      "tag": "Brent",
-      "data": "17/12/2026",
-      "titulo_en": "Government extends oil export tax by two months"
-    },
-    {
-      "titulo": "Com clima no radar, São Martinho encerra moagem de cana abaixo do esperado",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/com-clima-no-radar-sao-martinho-encerra-moagem-de-cana-abaixo-do-esperado",
-      "tag": "Produção",
-      "data": "17/12/2026",
-      "titulo_en": "With the weather on the radar, São Martinho ends sugarcane milling below expectations"
-    },
-    {
-      "titulo": "Brasil atrai investimentos bilionários na produção de biocombustíveis",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/brasil-atrai-investimentos-bilionarios-na-producao-de-biocombustiveis",
-      "tag": "Produção",
-      "data": "17/12/2026",
-      "titulo_en": "Brazil attracts billions in investments for biofuel production"
-    },
-    {
-      "titulo": "Estoques de etanol do Centro-Sul eram de 7,76 bi L em 1º de dezembro, com quedas anual e quinzenal",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/estoques-de-etanol-do-centro-sul-somam-7-76-bi-l-em-1-de-dezembro-com-quedas-anual-e-quinzenal",
-      "tag": "Etanol",
-      "data": "16/12/2026",
-      "titulo_en": "Ethanol stocks in the Center-South region stood at 7.76 billion liters on December 1, with year-on-year and biweekly declines"
     }
   ]
 }
