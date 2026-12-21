@@ -1,17 +1,17 @@
 {
-  "atualizado": "2026-12-18T16:31:28.651572",
-  "semana": "14/12 – 20/12/2026",
+  "atualizado": "2026-12-21T19:59:08.398348",
+  "semana": "21/12 – 27/12/2026",
   "nacional": {
-    "paridade": 71.9,
-    "etanol_medio": 4.75,
-    "gasolina_media": 6.61,
-    "municipios_vantajosos": 10,
-    "municipios_pesquisados": 27
+    "paridade": 71.7,
+    "etanol_medio": 4.73,
+    "gasolina_media": 6.6,
+    "municipios_vantajosos": 9,
+    "municipios_pesquisados": 26
   },
   "brent": {
-    "valor": 87.9,
-    "variacao": -1.96,
-    "data": "18/12/2026",
+    "valor": 88.56,
+    "variacao": -1.62,
+    "data": "21/12/2026",
     "fonte": "Yahoo Finance (ICE Brent)"
   },
   "etanol_paulinia": {
@@ -44,80 +44,74 @@
   ],
   "historico_brent": [
     {
-      "data": "28/10",
-      "valor": 114.88
+      "data": "29/10",
+      "valor": 117.64
     },
     {
-      "data": "05/11",
-      "valor": 98.29
+      "data": "06/11",
+      "valor": 98.32
     },
     {
-      "data": "12/11",
-      "valor": 95.82
+      "data": "13/11",
+      "valor": 95.84
     },
     {
-      "data": "19/11",
-      "valor": 91.98
+      "data": "20/11",
+      "valor": 92.57
     },
     {
-      "data": "27/11",
-      "valor": 95.44
+      "data": "30/11",
+      "valor": 95.66
     },
     {
-      "data": "04/12",
-      "valor": 91.63
+      "data": "07/12",
+      "valor": 89.89
     },
     {
-      "data": "11/12",
-      "valor": 84.77
+      "data": "14/12",
+      "valor": 84.78
     },
     {
-      "data": "18/12",
-      "valor": 87.9
+      "data": "21/12",
+      "valor": 88.56
     }
   ],
   "estados": [
     {
       "uf": "AC",
       "nome": "Acre",
-      "etanol": 4.78,
-      "gasolina": 7.18
+      "etanol": 4.8,
+      "gasolina": 7.19
     },
     {
       "uf": "AL",
       "nome": "Alagoas",
-      "etanol": 4.85,
-      "gasolina": 6.46
-    },
-    {
-      "uf": "AP",
-      "nome": "Amapá",
-      "etanol": 5.76,
-      "gasolina": 6.34
+      "etanol": 4.84,
+      "gasolina": 6.45
     },
     {
       "uf": "AM",
       "nome": "Amazonas",
-      "etanol": 4.95,
-      "gasolina": 6.96
+      "etanol": 4.64,
+      "gasolina": 6.37
     },
     {
       "uf": "BA",
       "nome": "Bahia",
-      "etanol": 4.82,
-      "gasolina": 6.4
+      "etanol": 4.76,
+      "gasolina": 6.34
     },
     {
       "uf": "CE",
       "nome": "Ceará",
-      "etanol": 4.83,
-      "gasolina": 6.86
+      "etanol": 4.82,
+      "gasolina": 6.78
     },
     {
       "uf": "DF",
       "nome": "Distrito Federal",
-      "etanol": 4.29,
-      "gasolina": 6.22
+      "etanol": 4.46,
+      "gasolina": 6.5
     },
     {
       "uf": "ES",
@@ -128,44 +122,44 @@
     {
       "uf": "GO",
       "nome": "Goiás",
-      "etanol": 4.51,
-      "gasolina": 6.65
+      "etanol": 4.47,
+      "gasolina": 6.58
     },
     {
       "uf": "MA",
       "nome": "Maranhão",
-      "etanol": 4.73,
-      "gasolina": 6.06
+      "etanol": 4.86,
+      "gasolina": 6.0
     },
     {
       "uf": "MT",
       "nome": "Mato Grosso",
-      "etanol": 4.37,
-      "gasolina": 6.97
+      "etanol": 4.35,
+      "gasolina": 6.91
     },
     {
       "uf": "MS",
       "nome": "Mato Grosso do Sul",
-      "etanol": 4.13,
-      "gasolina": 6.3
+      "etanol": 4.09,
+      "gasolina": 6.27
     },
     {
       "uf": "MG",
       "nome": "Minas Gerais",
-      "etanol": 4.49,
-      "gasolina": 6.48
+      "etanol": 4.48,
+      "gasolina": 6.49
     },
     {
       "uf": "PA",
       "nome": "Pará",
-      "etanol": 4.44,
-      "gasolina": 6.25
+      "etanol": 4.48,
+      "gasolina": 6.27
     },
     {
       "uf": "PB",
       "nome": "Paraíba",
-      "etanol": 4.32,
-      "gasolina": 6.2
+      "etanol": 4.31,
+      "gasolina": 6.19
     },
     {
       "uf": "PR",
@@ -176,38 +170,38 @@
     {
       "uf": "PE",
       "nome": "Pernambuco",
-      "etanol": 4.55,
-      "gasolina": 6.64
+      "etanol": 4.91,
+      "gasolina": 6.73
     },
     {
       "uf": "PI",
       "nome": "Piauí",
-      "etanol": 4.68,
-      "gasolina": 6.55
+      "etanol": 4.69,
+      "gasolina": 6.56
     },
     {
       "uf": "RJ",
       "nome": "Rio de Janeiro",
-      "etanol": 4.95,
+      "etanol": 4.94,
       "gasolina": 6.52
     },
     {
       "uf": "RN",
       "nome": "Rio Grande do Norte",
       "etanol": 4.63,
-      "gasolina": 6.02
+      "gasolina": 6.0
     },
     {
       "uf": "RS",
       "nome": "Rio Grande do Sul",
-      "etanol": 4.79,
-      "gasolina": 6.23
+      "etanol": 4.82,
+      "gasolina": 6.24
     },
     {
       "uf": "RO",
       "nome": "Rondônia",
-      "etanol": 5.09,
-      "gasolina": 7.47
+      "etanol": 5.11,
+      "gasolina": 7.46
     },
     {
       "uf": "RR",
@@ -218,14 +212,14 @@
     {
       "uf": "SC",
       "nome": "Santa Catarina",
-      "etanol": 4.78,
-      "gasolina": 6.5
+      "etanol": 4.81,
+      "gasolina": 6.51
     },
     {
       "uf": "SP",
       "nome": "São Paulo",
-      "etanol": 4.28,
-      "gasolina": 6.37
+      "etanol": 4.29,
+      "gasolina": 6.38
     },
     {
       "uf": "SE",
@@ -236,21 +230,17 @@
     {
       "uf": "TO",
       "nome": "Tocantins",
-      "etanol": 5.1,
+      "etanol": 5.04,
       "gasolina": 7.05
     }
   ],
   "pln_diario": {
-    "data": "17/12/2026",
-    "valor_m3": 3182.0,
-    "valor_litro": 3.182,
-    "anterior_litro": 3.183,
-    "variacao_dia": -0.03,
+    "data": "18/12/2026",
+    "valor_m3": 3187.0,
+    "valor_litro": 3.187,
+    "anterior_litro": 3.182,
+    "variacao_dia": 0.16,
     "historico": [
-      {
-        "data": "04/12/2026",
-        "valor_litro": 3.08
-      },
       {
         "data": "07/12/2026",
         "valor_litro": 3.0705
@@ -286,79 +276,98 @@
       {
         "data": "17/12/2026",
         "valor_litro": 3.182
+      },
+      {
+        "data": "18/12/2026",
+        "valor_litro": 3.187
       }
     ],
     "fonte": "CEPEA/ESALQ/B3 — Indicador diário do etanol hidratado, posto Paulínia (SP)"
   },
   "diagnostico_anp": {
-    "ed50": "download falhou: HTTP Error 404: Not Found",
-    "periodo": "29/11/2026 a 05/12/2026",
+    "periodo": "13/12/2026 a 19/12/2026",
     "linhas_São Paulo": [
       "São Paulo 6,38",
-      "São Paulo 4,25",
-      "São Paulo 7,22",
-      "São Paulo 121,56"
+      "São Paulo 4,29",
+      "São Paulo 7,13",
+      "São Paulo 121,13"
     ],
     "linhas_Belo Horizonte": [
-      "Belo Horizonte 6,51",
-      "Belo Horizonte 4,55",
-      "Belo Horizonte 6,91",
-      "Belo Horizonte | R$ 6,91"
+      "Belo Horizonte 6,49",
+      "Belo Horizonte 4,48",
+      "Belo Horizonte 6,87",
+      "Belo Horizonte 113,55"
     ],
     "linhas_Rio de Janeiro": [
-      "Rio de Janeiro 6,49",
-      "Rio de Janeiro 4,89",
-      "Rio de Janeiro 7,04",
-      "Rio de Janeiro 99,08"
+      "Rio de Janeiro 6,52",
+      "Rio de Janeiro 4,94",
+      "Rio de Janeiro 7,10",
+      "Rio de Janeiro 100,28"
     ],
     "linhas_Curitiba": [
       "Curitiba 6,93",
-      "Curitiba | R$ 6,93",
-      "Curitiba 4,93",
-      "Curitiba | R$ 4,93"
+      "Curitiba 4,92",
+      "Curitiba 7,15",
+      "Curitiba 111,87"
     ],
     "linhas_Porto Alegre": [
-      "Porto Alegre 6,14",
-      "Porto Alegre | R$ 6,14",
-      "Porto Alegre 4,68",
-      "Porto Alegre"
+      "Porto Alegre 6,24",
+      "Porto Alegre 4,82",
+      "Porto Alegre",
+      "Porto Alegre 6,83"
     ],
     "linhas_Salvador": [
-      "Salvador 6,32",
-      "Salvador 4,60",
-      "Salvador 7,47",
-      "Salvador 126,11"
+      "Salvador 6,34",
+      "Salvador 4,76",
+      "Salvador | R$ 4,76",
+      "Salvador 6,89"
     ],
     "linhas_Goiânia": [
-      "Goiânia 6,68",
-      "Goiânia 4,42",
-      "Goiânia",
-      "Goiânia 6,92"
+      "Goiânia 6,58",
+      "Goiânia | R$ 6,58",
+      "Goiânia 4,47",
+      "Goiânia 6,79"
     ],
     "linhas_Brasília": [
-      "Brasília 6,40",
-      "Brasília 4,34",
-      "Brasília | R$ 4,34",
-      "Brasília 7,27"
+      "Brasília 6,50",
+      "Brasília | R$ 6,50",
+      "Brasília 4,46",
+      "Brasília | R$ 4,46"
     ],
     "linhas_Florianópolis": [
-      "Florianópolis 6,43",
-      "Florianópolis | R$ 6,43",
-      "Florianópolis 4,72",
-      "Florianópolis 7,39"
+      "Florianópolis 6,51",
+      "Florianópolis 4,81",
+      "Florianópolis 7,35",
+      "Florianópolis | R$ 7,35"
     ],
     "linhas_Recife": [
-      "Recife 6,70",
-      "Recife 4,60",
-      "Recife 6,87",
-      "Recife | R$ 6,87"
+      "Recife 6,73",
+      "Recife | R$ 6,73",
+      "Recife 4,91",
+      "Recife | R$ 4,91"
     ],
-    "ed49": "ok, 18473 chars; sem preço: []; trecho Macapá: Macapá 6,29 | Macapá 5,67 | Macapá | Macapá 7,25 | Macapá 126,45 | Macapá | R$ 126,45"
+    "ed51": "ok, 18286 chars; sem preço: ['AP']; trecho Macapá: Macapá - | Macapá - | Macapá - | Macapá -"
   },
   "diagnostico_pln": {
     "status": "ok"
   },
   "noticias": [
+    {
+      "titulo": "BNDES RenovaBio registra R$ 140 mi em dois contratos para sucroenergéticas em 2026",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/bndes-renovabio-registra-r-140-mi-em-dois-contratos-para-sucroenergeticas-em-2026",
+      "tag": "RenovaBio",
+      "data": "21/12/2026",
+      "titulo_en": "BNDES RenovaBio records R$140 million in two contracts for sugar-energy companies in 2026"
+    },
+    {
+      "titulo": "[Unica] Atualização da safra de cana-de-açúcar 2026/27 até setembro",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/unica-atualizacao-da-safra-de-cana-de-acucar-2026-27-ate-setembro",
+      "tag": "Produção",
+      "data": "21/12/2026",
+      "titulo_en": "[Unica] Update on the 2026/27 sugarcane harvest through September"
+    },
     {
       "titulo": "Unidade Paulicéia encerra safra 2026/27 com moagem superior a 2,1 milhões de toneladas",
       "fonte": "NovaCana",
@@ -422,22 +431,6 @@
       "tag": "Etanol",
       "data": "17/12/2026",
       "titulo_en": "Fuel taxes change in January"
-    },
-    {
-      "titulo": "Raízen inicia avaliação de sócios na distribuição de combustíveis e lubrificantes",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/raizen-inicia-avaliacao-de-socios-na-distribuicao-de-combustiveis-e-lubrificantes",
-      "tag": "Etanol",
-      "data": "17/12/2026",
-      "titulo_en": "Raízen begins evaluation of partners in fuel and lubricant distribution"
-    },
-    {
-      "titulo": "Cerco ao uso do setor de combustíveis pelo crime organizado desloca crime para etanol hidratado",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/cerco-ao-uso-do-setor-de-combustiveis-pelo-crime-organizado-desloca-crime-para-etanol-hidratado",
-      "tag": "Etanol",
-      "data": "17/12/2026",
-      "titulo_en": "Crackdown on organized crime's use of the fuel sector shifts crime to hydrous ethanol"
     }
   ]
 }
