@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-22T17:45:14.369336",
+  "atualizado": "2026-12-23T17:39:14.732011",
   "semana": "21/12 – 27/12/2026",
   "nacional": {
     "paridade": 71.7,
@@ -9,9 +9,9 @@
     "municipios_pesquisados": 26
   },
   "brent": {
-    "valor": 91.24,
-    "variacao": 0.7,
-    "data": "22/12/2026",
+    "valor": 88.66,
+    "variacao": -5.58,
+    "data": "23/12/2026",
     "fonte": "Yahoo Finance (ICE Brent)"
   },
   "etanol_paulinia": {
@@ -44,36 +44,36 @@
   ],
   "historico_brent": [
     {
-      "data": "02/11",
-      "valor": 104.77
+      "data": "03/11",
+      "valor": 103.6
     },
     {
-      "data": "09/11",
-      "valor": 92.57
+      "data": "10/11",
+      "valor": 91.49
     },
     {
-      "data": "16/11",
-      "valor": 92.44
+      "data": "17/11",
+      "valor": 93.14
     },
     {
-      "data": "23/11",
-      "valor": 89.37
+      "data": "24/11",
+      "valor": 91.4
     },
     {
-      "data": "01/12",
-      "valor": 94.79
+      "data": "02/12",
+      "valor": 95.33
     },
     {
-      "data": "08/12",
-      "valor": 90.75
+      "data": "09/12",
+      "valor": 89.7
     },
     {
-      "data": "15/12",
-      "valor": 83.17
+      "data": "16/12",
+      "valor": 86.18
     },
     {
-      "data": "22/12",
-      "valor": 91.24
+      "data": "23/12",
+      "valor": 88.66
     }
   ],
   "estados": [
@@ -235,16 +235,12 @@
     }
   ],
   "pln_diario": {
-    "data": "21/12/2026",
-    "valor_m3": 3219.5,
-    "valor_litro": 3.2195,
-    "anterior_litro": 3.187,
-    "variacao_dia": 1.02,
+    "data": "22/12/2026",
+    "valor_m3": 3223.5,
+    "valor_litro": 3.2235,
+    "anterior_litro": 3.2195,
+    "variacao_dia": 0.12,
     "historico": [
-      {
-        "data": "08/12/2026",
-        "valor_litro": 3.073
-      },
       {
         "data": "09/12/2026",
         "valor_litro": 3.0705
@@ -280,6 +276,10 @@
       {
         "data": "21/12/2026",
         "valor_litro": 3.2195
+      },
+      {
+        "data": "22/12/2026",
+        "valor_litro": 3.2235
       }
     ],
     "fonte": "CEPEA/ESALQ/B3 — Indicador diário do etanol hidratado, posto Paulínia (SP)"
