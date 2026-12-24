@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-23T17:39:14.732011",
+  "atualizado": "2026-12-24T17:29:02.103785",
   "semana": "21/12 – 27/12/2026",
   "nacional": {
     "paridade": 71.7,
@@ -9,9 +9,9 @@
     "municipios_pesquisados": 26
   },
   "brent": {
-    "valor": 88.66,
-    "variacao": -5.58,
-    "data": "23/12/2026",
+    "valor": 88.28,
+    "variacao": -2.61,
+    "data": "24/12/2026",
     "fonte": "Yahoo Finance (ICE Brent)"
   },
   "etanol_paulinia": {
@@ -44,36 +44,36 @@
   ],
   "historico_brent": [
     {
-      "data": "03/11",
-      "valor": 103.6
+      "data": "04/11",
+      "valor": 94.62
     },
     {
-      "data": "10/11",
-      "valor": 91.49
+      "data": "11/11",
+      "valor": 92.76
     },
     {
-      "data": "17/11",
-      "valor": 93.14
+      "data": "18/11",
+      "valor": 91.95
     },
     {
-      "data": "24/11",
-      "valor": 91.4
+      "data": "25/11",
+      "valor": 94.61
     },
     {
-      "data": "02/12",
-      "valor": 95.33
+      "data": "03/12",
+      "valor": 92.94
     },
     {
-      "data": "09/12",
-      "valor": 89.7
+      "data": "10/12",
+      "valor": 90.18
     },
     {
-      "data": "16/12",
-      "valor": 86.18
+      "data": "17/12",
+      "valor": 89.66
     },
     {
-      "data": "23/12",
-      "valor": 88.66
+      "data": "24/12",
+      "valor": 88.28
     }
   ],
   "estados": [
@@ -235,16 +235,12 @@
     }
   ],
   "pln_diario": {
-    "data": "22/12/2026",
-    "valor_m3": 3223.5,
-    "valor_litro": 3.2235,
-    "anterior_litro": 3.2195,
-    "variacao_dia": 0.12,
+    "data": "23/12/2026",
+    "valor_m3": 3244.0,
+    "valor_litro": 3.244,
+    "anterior_litro": 3.2235,
+    "variacao_dia": 0.64,
     "historico": [
-      {
-        "data": "09/12/2026",
-        "valor_litro": 3.0705
-      },
       {
         "data": "10/12/2026",
         "valor_litro": 3.107
@@ -280,6 +276,10 @@
       {
         "data": "22/12/2026",
         "valor_litro": 3.2235
+      },
+      {
+        "data": "23/12/2026",
+        "valor_litro": 3.244
       }
     ],
     "fonte": "CEPEA/ESALQ/B3 — Indicador diário do etanol hidratado, posto Paulínia (SP)"
@@ -399,38 +399,6 @@
       "tag": "Brent",
       "data": "18/12/2026",
       "titulo_en": "Petróleo fecha com alta de 4% após ataques a navios no Oriente Médio"
-    },
-    {
-      "titulo": "Da cana-de-açúcar ao pó de rocha: como o Brasil pode liderar a remoção de carbono",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/da-cana-de-acucar-ao-po-de-rocha-como-o-brasil-pode-liderar-a-remocao-de-carbono",
-      "tag": "RenovaBio",
-      "data": "17/12/2026",
-      "titulo_en": "From sugarcane to rock dust: How Brazil can lead the way in carbon removal"
-    },
-    {
-      "titulo": "Déficit global de açúcar aumenta e etanol ganha força na entressafra",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/deficit-global-de-acucar-aumenta-e-etanol-ganha-forca-na-entressafra",
-      "tag": "Etanol",
-      "data": "17/12/2026",
-      "titulo_en": "Global sugar deficit widens, and ethanol gains momentum in the off-season"
-    },
-    {
-      "titulo": "Barril do petróleo deve seguir caro em 2027, alerta consultoria Gavekal",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/barril-do-petroleo-deve-seguir-caro-em-2027-alerta-consultoria-gavekal",
-      "tag": "Brent",
-      "data": "17/12/2026",
-      "titulo_en": "Oil barrel prices expected to remain high in 2027, warns Gavekal consultancy"
-    },
-    {
-      "titulo": "Impostos sobre os combustíveis mudam em janeiro",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/impostos-sobre-os-combustiveis-mudam-em-janeiro",
-      "tag": "Etanol",
-      "data": "17/12/2026",
-      "titulo_en": "Fuel taxes change in January"
     }
   ]
 }
