@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-24T17:29:02.103785",
+  "atualizado": "2026-12-25T17:29:45.422643",
   "semana": "21/12 – 27/12/2026",
   "nacional": {
     "paridade": 71.7,
@@ -9,8 +9,8 @@
     "municipios_pesquisados": 26
   },
   "brent": {
-    "valor": 88.28,
-    "variacao": -2.61,
+    "valor": 90.8,
+    "variacao": 0.17,
     "data": "24/12/2026",
     "fonte": "Yahoo Finance (ICE Brent)"
   },
@@ -73,7 +73,7 @@
     },
     {
       "data": "24/12",
-      "valor": 88.28
+      "valor": 90.8
     }
   ],
   "estados": [
@@ -367,38 +367,6 @@
       "tag": "Produção",
       "data": "21/12/2026",
       "titulo_en": "[Unica] Update on the 2026/27 sugarcane harvest through September"
-    },
-    {
-      "titulo": "Unidade Paulicéia encerra safra 2026/27 com moagem superior a 2,1 milhões de toneladas",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/unidade-pauliceia-encerra-safra-2026-27-com-moagem-superior-a-2-1-milhoes-de-toneladas",
-      "tag": "Produção",
-      "data": "18/12/2026",
-      "titulo_en": "Unidade Paulicéia encerra safra 2026/27 com moagem superior a 2,1 milhões de toneladas"
-    },
-    {
-      "titulo": "[Retrospectiva 2026] As reportagens que marcaram o setor sucroenergético neste ano",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/retrospectiva-2026-as-reportagens-que-marcaram-o-setor-sucroenergetico-neste-ano",
-      "tag": "Etanol",
-      "data": "18/12/2026",
-      "titulo_en": "[Retrospectiva 2026] As reportagens que marcaram o setor sucroenergético neste ano"
-    },
-    {
-      "titulo": "Estudo da EPE aponta demanda de 165,2 bilhões de litros de combustíveis em 2026",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/estudo-da-epe-aponta-demanda-de-165-2-bilhoes-de-litros-de-combustiveis-em-2026",
-      "tag": "Etanol",
-      "data": "18/12/2026",
-      "titulo_en": "Estudo da EPE aponta demanda de 165,2 bilhões de litros de combustíveis em 2026"
-    },
-    {
-      "titulo": "Petróleo fecha com alta de 4% após ataques a navios no Oriente Médio",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/petroleo-fecha-com-alta-de-4-apos-ataques-a-navios-no-oriente-medio",
-      "tag": "Brent",
-      "data": "18/12/2026",
-      "titulo_en": "Petróleo fecha com alta de 4% após ataques a navios no Oriente Médio"
     }
   ]
 }
