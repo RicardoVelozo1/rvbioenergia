@@ -1,6 +1,6 @@
 {
-  "atualizado": "2026-12-25T17:29:45.422643",
-  "semana": "21/12 – 27/12/2026",
+  "atualizado": "2026-12-28T21:13:31.743806",
+  "semana": "28/12 – 03/01/2027",
   "nacional": {
     "paridade": 71.7,
     "etanol_medio": 4.73,
@@ -9,9 +9,9 @@
     "municipios_pesquisados": 26
   },
   "brent": {
-    "valor": 90.8,
-    "variacao": 0.17,
-    "data": "24/12/2026",
+    "valor": 88.12,
+    "variacao": -2.95,
+    "data": "28/12/2026",
     "fonte": "Yahoo Finance (ICE Brent)"
   },
   "etanol_paulinia": {
@@ -44,36 +44,36 @@
   ],
   "historico_brent": [
     {
-      "data": "04/11",
-      "valor": 94.62
+      "data": "05/11",
+      "valor": 98.29
     },
     {
-      "data": "11/11",
-      "valor": 92.76
+      "data": "12/11",
+      "valor": 95.82
     },
     {
-      "data": "18/11",
-      "valor": 91.95
+      "data": "19/11",
+      "valor": 91.98
     },
     {
-      "data": "25/11",
-      "valor": 94.61
+      "data": "27/11",
+      "valor": 95.44
     },
     {
-      "data": "03/12",
-      "valor": 92.94
+      "data": "04/12",
+      "valor": 91.63
     },
     {
-      "data": "10/12",
-      "valor": 90.18
+      "data": "11/12",
+      "valor": 84.77
     },
     {
-      "data": "17/12",
-      "valor": 89.66
+      "data": "18/12",
+      "valor": 90.02
     },
     {
-      "data": "24/12",
-      "valor": 90.8
+      "data": "28/12",
+      "valor": 88.12
     }
   ],
   "estados": [
@@ -285,6 +285,7 @@
     "fonte": "CEPEA/ESALQ/B3 — Indicador diário do etanol hidratado, posto Paulínia (SP)"
   },
   "diagnostico_anp": {
+    "ed52": "download falhou: HTTP Error 404: Not Found",
     "periodo": "13/12/2026 a 19/12/2026",
     "linhas_São Paulo": [
       "São Paulo 6,38",
@@ -353,20 +354,36 @@
   },
   "noticias": [
     {
-      "titulo": "BNDES RenovaBio registra R$ 140 mi em dois contratos para sucroenergéticas em 2026",
+      "titulo": "[Retrospectiva 2026] As reportagens que marcaram o setor sucroenergético neste ano",
       "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/bndes-renovabio-registra-r-140-mi-em-dois-contratos-para-sucroenergeticas-em-2026",
-      "tag": "RenovaBio",
-      "data": "21/12/2026",
-      "titulo_en": "BNDES RenovaBio records R$140 million in two contracts for sugar-energy companies in 2026"
+      "url": "https://www.novacana.com/noticias/retrospectiva-2026-as-reportagens-que-marcaram-o-setor-sucroenergetico-neste-ano",
+      "tag": "Etanol",
+      "data": "28/12/2026",
+      "titulo_en": "[2026 Review] The stories that made headlines in the sugar-energy sector this year"
     },
     {
-      "titulo": "[Unica] Atualização da safra de cana-de-açúcar 2026/27 até setembro",
+      "titulo": "Unidade Paulicéia encerra safra 2026/27 com moagem superior a 2,1 milhões de toneladas",
       "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/unica-atualizacao-da-safra-de-cana-de-acucar-2026-27-ate-setembro",
+      "url": "https://www.novacana.com/noticias/unidade-pauliceia-encerra-safra-2026-27-com-moagem-superior-a-2-1-milhoes-de-toneladas",
       "tag": "Produção",
-      "data": "21/12/2026",
-      "titulo_en": "[Unica] Update on the 2026/27 sugarcane harvest through September"
+      "data": "28/12/2026",
+      "titulo_en": "Paulicéia unit ends the 2026/27 harvest with crushing exceeding 2.1 million tons"
+    },
+    {
+      "titulo": "Estudo da EPE aponta demanda de 165,2 bilhões de litros de combustíveis em 2026",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/estudo-da-epe-aponta-demanda-de-165-2-bilhoes-de-litros-de-combustiveis-em-2026",
+      "tag": "Etanol",
+      "data": "28/12/2026",
+      "titulo_en": "EPE study projects demand for 165.2 billion liters of fuel in 2026"
+    },
+    {
+      "titulo": "Petróleo fecha com alta de 4% após ataques a navios no Oriente Médio",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/petroleo-fecha-com-alta-de-4-apos-ataques-a-navios-no-oriente-medio",
+      "tag": "Brent",
+      "data": "28/12/2026",
+      "titulo_en": "Oil closes up 4% after attacks on ships in the Middle East"
     }
   ]
 }
