@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-28T21:13:31.743806",
+  "atualizado": "2026-12-29T18:21:19.272882",
   "semana": "28/12 – 03/01/2027",
   "nacional": {
     "paridade": 71.7,
@@ -9,9 +9,9 @@
     "municipios_pesquisados": 26
   },
   "brent": {
-    "valor": 88.12,
-    "variacao": -2.95,
-    "data": "28/12/2026",
+    "valor": 87.46,
+    "variacao": -2.98,
+    "data": "29/12/2026",
     "fonte": "Yahoo Finance (ICE Brent)"
   },
   "etanol_paulinia": {
@@ -44,36 +44,36 @@
   ],
   "historico_brent": [
     {
-      "data": "05/11",
-      "valor": 98.29
+      "data": "06/11",
+      "valor": 98.32
     },
     {
-      "data": "12/11",
-      "valor": 95.82
+      "data": "13/11",
+      "valor": 95.84
     },
     {
-      "data": "19/11",
-      "valor": 91.98
+      "data": "20/11",
+      "valor": 92.57
     },
     {
-      "data": "27/11",
-      "valor": 95.44
+      "data": "30/11",
+      "valor": 95.66
     },
     {
-      "data": "04/12",
-      "valor": 91.63
+      "data": "07/12",
+      "valor": 89.89
     },
     {
-      "data": "11/12",
-      "valor": 84.77
+      "data": "14/12",
+      "valor": 84.78
     },
     {
-      "data": "18/12",
-      "valor": 90.02
+      "data": "21/12",
+      "valor": 90.61
     },
     {
-      "data": "28/12",
-      "valor": 88.12
+      "data": "29/12",
+      "valor": 87.46
     }
   ],
   "estados": [
@@ -235,16 +235,12 @@
     }
   ],
   "pln_diario": {
-    "data": "23/12/2026",
-    "valor_m3": 3244.0,
-    "valor_litro": 3.244,
-    "anterior_litro": 3.2235,
-    "variacao_dia": 0.64,
+    "data": "28/12/2026",
+    "valor_m3": 3249.0,
+    "valor_litro": 3.249,
+    "anterior_litro": 3.244,
+    "variacao_dia": 0.15,
     "historico": [
-      {
-        "data": "10/12/2026",
-        "valor_litro": 3.107
-      },
       {
         "data": "11/12/2026",
         "valor_litro": 3.135
@@ -280,6 +276,10 @@
       {
         "data": "23/12/2026",
         "valor_litro": 3.244
+      },
+      {
+        "data": "28/12/2026",
+        "valor_litro": 3.249
       }
     ],
     "fonte": "CEPEA/ESALQ/B3 — Indicador diário do etanol hidratado, posto Paulínia (SP)"
@@ -353,6 +353,22 @@
     "status": "ok"
   },
   "noticias": [
+    {
+      "titulo": "BNDES RenovaBio registra R$ 140 mi em dois contratos para sucroenergéticas em 2026",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/bndes-renovabio-registra-r-140-mi-em-dois-contratos-para-sucroenergeticas-em-2026",
+      "tag": "RenovaBio",
+      "data": "29/12/2026",
+      "titulo_en": "BNDES RenovaBio records R$ 140 million in two contracts for sugar-energy companies in 2026"
+    },
+    {
+      "titulo": "[Unica] Atualização da safra de cana-de-açúcar 2026/27 até setembro",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/unica-atualizacao-da-safra-de-cana-de-acucar-2026-27-ate-setembro",
+      "tag": "Produção",
+      "data": "29/12/2026",
+      "titulo_en": "[Unica] Update on the 2026/27 sugarcane harvest through September"
+    },
     {
       "titulo": "[Retrospectiva 2026] As reportagens que marcaram o setor sucroenergético neste ano",
       "fonte": "NovaCana",
