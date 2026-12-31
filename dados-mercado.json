@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-30T23:18:34.513857",
+  "atualizado": "2026-12-31T18:17:48.696514",
   "semana": "28/12 – 03/01/2027",
   "nacional": {
     "paridade": 72.2,
@@ -9,10 +9,10 @@
     "municipios_pesquisados": 27
   },
   "brent": {
-    "valor": 87.46,
-    "variacao": -2.98,
+    "valor": 88.09,
+    "variacao": -2.24,
     "data": "29/12/2026",
-    "fonte": "Yahoo Finance (ICE Brent)"
+    "fonte": "GitHub Datasets"
   },
   "etanol_paulinia": {
     "hidratado": 2.8799,
@@ -44,36 +44,36 @@
   ],
   "historico_brent": [
     {
-      "data": "09/11",
-      "valor": 92.57
+      "data": "10/11",
+      "valor": 91.49
     },
     {
-      "data": "16/11",
-      "valor": 92.44
+      "data": "17/11",
+      "valor": 93.14
     },
     {
-      "data": "23/11",
-      "valor": 89.37
+      "data": "24/11",
+      "valor": 91.4
     },
     {
-      "data": "01/12",
-      "valor": 94.79
+      "data": "02/12",
+      "valor": 95.33
     },
     {
-      "data": "08/12",
-      "valor": 90.75
+      "data": "09/12",
+      "valor": 89.7
     },
     {
-      "data": "15/12",
-      "valor": 83.17
+      "data": "16/12",
+      "valor": 86.18
     },
     {
-      "data": "22/12",
-      "valor": 93.9
+      "data": "23/12",
+      "valor": 90.65
     },
     {
-      "data": "30/12",
-      "valor": 85.46
+      "data": "31/12",
+      "valor": 89.49
     }
   ],
   "estados": [
